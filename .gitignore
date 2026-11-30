@@ -23,3 +23,8 @@ instance/
 
 # Logs
 *.log
+*.swp
+*.swo
+*.save
+.coverage
+htmlcov/
