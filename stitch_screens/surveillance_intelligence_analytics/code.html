@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-highest":"#313441","surface-variant":"#313441","on-error-container":"#ffdad6","on-background":"#dfe2f2","on-tertiary-container":"#a1002d","outline-variant":"#3c494e","secondary-container":"#16ff9e","secondary-fixed":"#56ffa8","on-primary-container":"#00566a","on-secondary-fixed-variant":"#00522f","surface-dim":"#0f131e","tertiary-container":"#ffabaf","on-secondary-container":"#007243","surface":"#0f131e","surface-container-low":"#171b27","on-tertiary-fixed-variant":"#920028","tertiary-fixed":"#ffdada","secondary":"#f5fff4","inverse-surface":"#dfe2f2","outline":"#859399","primary-container":"#00d2ff","surface-tint":"#47d6ff","on-primary":"#003543","on-primary-fixed-variant":"#004e60","tertiary-fixed-dim":"#ffb3b6","primary-fixed-dim":"#47d6ff","on-tertiary-fixed":"#40000c","on-error":"#690005","error-container":"#93000a","on-secondary-fixed":"#002110","on-surface-variant":"#bbc9cf","tertiary":"#ffd3d4","background":"#0f131e","secondary-fixed-dim":"#00e38b","inverse-on-surface":"#2c303c","on-tertiary":"#68001a","error":"#ffb4ab","primary-fixed":"#b6ebff","on-secondary":"#00391f","inverse-primary":"#00677f","primary":"#a5e7ff","on-primary-fixed":"#001f28","on-surface":"#dfe2f2","surface-container":"#1b1f2b","surface-container-high":"#262a36","surface-bright":"#353945","surface-container-lowest":"#0a0e19"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-lg":"1.25rem","gutter-desktop":"1.5rem",gutter:"1rem","space-xl":"2rem","margin-desktop":"2rem","space-sm":"0.5rem",margin:"1rem","space-md":"0.75rem","space-xs":"0.25rem"},fontFamily:{"headline-lg":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"label-sm":["JetBrains Mono"],"label-md":["JetBrains Mono"],"headline-md":["Space Grotesk"],"title-sm":["Inter"],"body-md":["Inter"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Space Grotesk"],"headline-xl":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"]},fontSize:{"headline-lg":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-lg":["15px",{lineHeight:"22px",fontWeight:"400"}],"body-sm":["11px",{lineHeight:"16px",fontWeight:"400"}],"label-sm":["9px",{lineHeight:"12px",letterSpacing:"0.08em",fontWeight:"600"}],"label-md":["11px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",fontWeight:"600"}],"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"body-md":["13px",{lineHeight:"18px",fontWeight:"400"}],"label-lg":["13px",{lineHeight:"18px",letterSpacing:"0.04em",fontWeight:"500"}],"headline-lg-mobile":["22px",{lineHeight:"30px",letterSpacing:"-0.005em",fontWeight:"600"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest flex flex-col justify-between z-50 shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center justify-between bg-surface-container-low"><div class="flex items-center gap-space-sm"><img alt="MotionAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA_C6FBPlBzcXrEirwvsv8z8whywGhT9T_qbqs8UJO6wmmU52nXawLfMsJNlm-YcMcR55FnyfGmBVOPWxs3LOYW0KRsCHup_QOCThWjlubH85F0fo0UP9yS2n5ydxz3UZ4rUB3TpN59vT1Kmz6njvPg-ho2Kl8Rx10XESmmdegEOXlNitcP8q17z0GObJQ8I7OGTZWYSZnRDbnHU0SKmFsJiuzk2Sit17qMdM3vyVfWPA"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none">MotionAI</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase mt-space-xs">TACTICAL PLATFORM</span></div></div><span class="font-label-sm text-label-sm bg-surface-container text-primary-fixed-dim px-space-xs py-0.5 rounded tracking-widest uppercase">v3.4 ENT</span></div><div class="px-space-md pt-space-lg pb-space-xs"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Operational Surveillance</span></div><nav class="flex flex-col px-space-sm gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_16px_rgba(0,210,255,0.35)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#"><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="live-monitoring" href="#"><span>Live Monitoring</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="object-detection" href="#"><span>Object Detection</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="detection-history" href="#"><span>Detection History</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded transition-all bg-primary-container text-on-primary-container font-semibold shadow-[0_0_16px_rgba(0,210,255,0.35)]" data-path="analytics" href="#"><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="camera-settings" href="#"><span>Camera Settings</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-settings" href="#"><span>System Settings</span></a></nav></div><div class="p-space-sm bg-surface-container-low"><div class="flex items-center justify-between p-space-sm bg-surface-container rounded"><div class="flex items-center gap-space-sm"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpeNra1NZTy3TVGpMR3HyLsiLzttQSC1Ge4-EblrLQOwyMimg7TnokSnXfJ3lD1SS_3A36OKhvJr8ks1G575JhXpdCYJakV6xdh0HNwYt-6_EPY60VWAVR9tZmDR5HA1xyz2_CXdQITPXJFhoa84VnRWEpjsYgrg9A89Bevr0tqG5qnnZYGYt_px36WDudY2T8ZU63GVexOgukw34muLoQ1BWO7MlM5o2DSAB03ZNj"/><span class="absolute bottom-0 right-0 w-2 h-2 rounded-full bg-secondary-container ring-2 ring-surface-container"></span></div><div class="flex flex-col"><span class="font-title-sm text-body-md text-on-surface">Elena Rostova</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase">SecOps Lead</span></div></div><button class="p-space-xs text-outline hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-title-sm">more_vert</span></button></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.4)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Surveillance Network / Sector 4-A</span><span class="font-headline-md text-headline-md text-on-surface">Operational Console</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-secondary-fixed"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span>AI ENGINE 99.98%</span></div><div class="hidden lg:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-primary-fixed-dim"><span class="material-symbols-outlined text-body-md text-primary">cell_tower</span><span>16/16 STREAMS SYNC</span></div><div class="hidden md:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-outline"><span class="material-symbols-outlined text-body-md">speed</span><span>14ms</span></div><div class="relative flex items-center"><button class="p-space-xs text-outline hover:text-on-surface transition-colors relative"><span class="material-symbols-outlined text-headline-md">notifications</span><span class="absolute top-1 right-1 w-4 h-4 bg-error text-on-error font-label-sm text-label-sm rounded-full flex items-center justify-center font-bold">3</span></button></div><button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container px-space-md py-space-xs rounded font-headline-md text-body-md hover:bg-surface-tint transition-all shadow-[0_0_12px_rgba(0,210,255,0.4)]"><span class="material-symbols-outlined text-title-sm">flight_takeoff</span><span class="tracking-wide uppercase font-semibold">Deploy Drone Feed</span></button><div class="flex items-center gap-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpeNra1NZTy3TVGpMR3HyLsiLzttQSC1Ge4-EblrLQOwyMimg7TnokSnXfJ3lD1SS_3A36OKhvJr8ks1G575JhXpdCYJakV6xdh0HNwYt-6_EPY60VWAVR9tZmDR5HA1xyz2_CXdQITPXJFhoa84VnRWEpjsYgrg9A89Bevr0tqG5qnnZYGYt_px36WDudY2T8ZU63GVexOgukw34muLoQ1BWO7MlM5o2DSAB03ZNj"/><span class="material-symbols-outlined text-outline text-title-sm cursor-pointer hover:text-on-surface">expand_more</span></div></div></header><main class="w-full pt-16 bg-surface px-space-lg flex-1"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Breadcrumb & Page Meta -->
+<div class="flex flex-col gap-space-xs mb-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm font-label-md text-label-md text-outline tracking-wider">
+<span>SYS</span>
+<span class="text-surface-variant">//</span>
+<span>TACTICAL</span>
+<span class="text-surface-variant">//</span>
+<span>AUDIT &amp; FORENSICS</span>
+<span class="text-surface-variant">//</span>
+<span class="text-primary-container font-semibold">NEURAL ANALYTICS</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-high px-space-sm py-0.5 rounded font-label-sm text-label-sm text-secondary-fixed shadow-[0_0_12px_rgba(0,255,157,0.15)]">
+<span class="relative flex h-1.5 w-1.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-secondary-container"></span>
+</span>
+<span class="tracking-widest uppercase">TELEMETRY AGGREGATED // REAL-TIME ENGINE</span>
+</div>
+</div>
+<!-- Title & Subtitle + Operational Toolbar -->
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-space-md pt-space-xs">
+<div class="flex flex-col max-w-3xl">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Surveillance Intelligence &amp; Analytics</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Deep multi-spectral telemetry analysis, temporal trend curves, entity velocity distribution, and sensor throughput across Sector 4-A optical grid.</p>
+</div>
+<!-- Action Tools -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low rounded p-0.5 shadow-sm">
+<button class="px-space-sm py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors">Last 24 Hours</button>
+<button class="px-space-sm py-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold shadow-[0_0_12px_rgba(0,210,255,0.4)]">Last 7 Days</button>
+<button class="px-space-sm py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors">Last 30 Days</button>
+<button class="px-space-sm py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors">Custom Range</button>
+</div>
+<button class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-body-md text-primary">calendar_month</span>
+<span>Nov 21 - Nov 27, 2026 UTC</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-body-md text-secondary-fixed">videocam</span>
+<span>All 16 Optical Nodes</span>
+<span class="material-symbols-outlined text-label-md text-outline">expand_more</span>
+</button>
+<div class="h-6 w-px bg-surface-variant hidden md:block"></div>
+<button class="flex items-center gap-space-xs bg-surface-container hover:bg-surface-container-high text-primary px-space-sm py-1 rounded font-label-md text-label-md transition-all">
+<span class="material-symbols-outlined text-body-md">picture_as_pdf</span>
+<span class="uppercase">Export PDF Dossier</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container hover:bg-surface-container-high text-on-surface px-space-sm py-1 rounded font-label-md text-label-md transition-all">
+<span class="material-symbols-outlined text-body-md">download</span>
+<span class="uppercase">CSV</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 1. Top Executive KPI Summary Row (4 Metric Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-space-md mb-space-lg">
+<!-- Total Motion Events -->
+<div class="bg-surface-container-low/90 backdrop-blur-md p-space-md rounded shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container-high/60 transition-all">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary-container/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Total Motion Events (7D)</span>
+<div class="flex items-baseline gap-space-sm mt-1">
+<span class="font-headline-xl text-headline-xl text-on-surface tracking-tight font-bold">1,248,930</span>
+</div>
+</div>
+<div class="flex items-center gap-0.5 bg-surface-container px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary-fixed">
+<span class="material-symbols-outlined text-label-sm">trending_up</span>
+<span>+18.4%</span>
+</div>
+</div>
+<div class="mt-space-md flex items-end justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Avg 178.4k events/day</span>
+<span class="font-label-sm text-label-sm text-primary">Inference sync: 99.98%</span>
+</div>
+<!-- Sparkline Curve SVG -->
+<div class="w-32 h-9">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 100 30">
+<defs>
+<lineargradient id="sparklineGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00d2ff" stop-opacity="0.35"></stop>
+<stop offset="100%" stop-color="#00d2ff" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<path d="M0,24 Q16,22 30,15 T60,18 T85,6 L100,2 L100,30 L0,30 Z" fill="url(#sparklineGrad)"></path>
+<path d="M0,24 Q16,22 30,15 T60,18 T85,6 L100,2" fill="none" stroke="#00d2ff" stroke-linecap="round" stroke-width="2"></path>
+<circle class="animate-pulse" cx="100" cy="2" fill="#00d2ff" r="2.5"></circle>
+</svg>
+</div>
+</div>
+</div>
+<!-- Most Active Camera Card -->
+<div class="bg-surface-container-low/90 backdrop-blur-md p-space-md rounded shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container-high/60 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Top Cluster Node</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface mt-1 font-semibold truncate">CAM 01 — Main Perimeter</span>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-space-xs py-0.5 rounded text-primary uppercase font-mono">OPT-4K</span>
+</div>
+<div class="mt-space-sm">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">342,810</span>
+<span class="font-label-sm text-label-sm text-outline">events (27.4% total)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden mt-space-xs">
+<div class="bg-primary-container h-full rounded-full" style="width: 27.4%"></div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>PEAK: 08:00 - 10:00 UTC</span>
+<span class="text-secondary-fixed font-semibold">100% UPTIME // 60FPS</span>
+</div>
+</div>
+<!-- People Detected (7D) -->
+<div class="bg-surface-container-low/90 backdrop-blur-md p-space-md rounded shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container-high/60 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Pedestrian &amp; Staff (7D)</span>
+<div class="flex items-baseline gap-space-sm mt-1">
+<span class="font-headline-xl text-headline-xl text-on-surface tracking-tight font-bold">428,190</span>
+</div>
+</div>
+<div class="flex items-center gap-0.5 bg-surface-container px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary-fixed">
+<span class="material-symbols-outlined text-label-sm">trending_up</span>
+<span>+12.6%</span>
+</div>
+</div>
+<div class="mt-space-sm">
+<div class="flex justify-between font-label-sm text-label-sm mb-1">
+<span class="text-outline">Traffic Share</span>
+<span class="text-secondary-fixed">34.3% of total</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full rounded-full" style="width: 34.3%"></div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>BIOMETRIC REID MATCH</span>
+<span class="text-on-surface font-semibold">99.4% CONF</span>
+</div>
+</div>
+<!-- Vehicle / Logistics (7D) -->
+<div class="bg-surface-container-low/90 backdrop-blur-md p-space-md rounded shadow-md flex flex-col justify-between relative overflow-hidden group hover:bg-surface-container-high/60 transition-all">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Vehicles &amp; Logistics (7D)</span>
+<div class="flex items-baseline gap-space-sm mt-1">
+<span class="font-headline-xl text-headline-xl text-on-surface tracking-tight font-bold">584,200</span>
+</div>
+</div>
+<div class="flex items-center gap-0.5 bg-surface-container px-space-xs py-0.5 rounded font-label-sm text-label-sm text-secondary-fixed">
+<span class="material-symbols-outlined text-label-sm">trending_up</span>
+<span>+22.1%</span>
+</div>
+</div>
+<div class="mt-space-sm">
+<div class="flex justify-between font-label-sm text-label-sm mb-1">
+<span class="text-outline">Traffic Share</span>
+<span class="text-primary">46.8% of total</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 46.8%"></div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-outline">
+<span>ALPR / OCR RESOLUTION</span>
+<span class="text-primary-fixed-dim font-semibold">98.2% ACCURACY</span>
+</div>
+</div>
+</div>
+<!-- 2. Primary Multi-Stream Temporal Trends Section (70/30 split) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md mb-space-lg">
+<!-- Main Spline Chart Panel (8 cols) -->
+<div class="xl:col-span-8 bg-surface-container-low/90 backdrop-blur-md p-space-lg rounded shadow-md flex flex-col justify-between relative">
+<!-- Panel Header & Filtering Options -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Temporal Dynamics</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">Daily &amp; Weekly Motion Activity &amp; Entity Classification</h2>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- View Modes -->
+<div class="flex items-center bg-surface-container rounded p-0.5">
+<button class="px-space-sm py-0.5 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold shadow-sm">7-Day Daily Trend</button>
+<button class="px-space-sm py-0.5 rounded text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface transition-colors">30-Day Velocity</button>
+<button class="px-space-sm py-0.5 rounded text-on-surface-variant font-label-sm text-label-sm hover:text-on-surface transition-colors">Cumulative Ingestion</button>
+</div>
+<!-- Entity Filter Toggles -->
+<div class="flex items-center gap-space-xs pl-space-xs">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface bg-surface-container px-space-xs py-0.5 rounded cursor-pointer">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>People</span>
+</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface bg-surface-container px-space-xs py-0.5 rounded cursor-pointer">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span>Vehicles</span>
+</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface bg-surface-container px-space-xs py-0.5 rounded cursor-pointer">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>Drones</span>
+</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface bg-surface-container px-space-xs py-0.5 rounded cursor-pointer">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>Anomalies</span>
+</span>
+</div>
+</div>
+</div>
+<!-- High-Fidelity SVG Temporal Area Chart -->
+<div class="relative w-full h-80 my-space-xs select-none">
+<!-- SVG Area Chart -->
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 800 280">
+<defs>
+<!-- Vehicles Gradient -->
+<lineargradient id="cyanArea" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#00d2ff" stop-opacity="0.45"></stop>
+<stop offset="90%" stop-color="#00d2ff" stop-opacity="0.02"></stop>
+</lineargradient>
+<!-- People Gradient -->
+<lineargradient id="greenArea" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#16ff9e" stop-opacity="0.30"></stop>
+<stop offset="90%" stop-color="#16ff9e" stop-opacity="0.0"></stop>
+</lineargradient>
+<lineargradient id="purpleArea" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ffd3d4" stop-opacity="0.25"></stop>
+<stop offset="90%" stop-color="#ffd3d4" stop-opacity="0.0"></stop>
+</lineargradient>
+<pattern height="50" id="gridLines" patternunits="userSpaceOnUse" width="133.33">
+<path d="M 133.33 0 L 0 0 0 50" fill="none" stroke="#262a36" stroke-dasharray="3,3" stroke-width="0.8"></path>
+</pattern>
+</defs>
+<!-- Grid Background -->
+<rect fill="url(#gridLines)" height="230" opacity="0.6" width="800"></rect>
+<!-- Baseline horizontal guide lines -->
+<line stroke="#313441" stroke-width="1" x1="0" x2="800" y1="230" y2="230"></line>
+<line stroke="#262a36" stroke-dasharray="2,2" stroke-width="1" x1="0" x2="800" y1="175" y2="175"></line>
+<line stroke="#262a36" stroke-dasharray="2,2" stroke-width="1" x1="0" x2="800" y1="115" y2="115"></line>
+<line stroke="#262a36" stroke-dasharray="2,2" stroke-width="1" x1="0" x2="800" y1="55" y2="55"></line>
+<!-- Drones/UAV Path -->
+<path d="M0,210 C70,205 130,208 200,200 C270,190 330,198 400,185 C470,175 530,180 600,165 C670,150 730,170 800,160 L800,230 L0,230 Z" fill="url(#purpleArea)"></path>
+<path d="M0,210 C70,205 130,208 200,200 C270,190 330,198 400,185 C470,175 530,180 600,165 C670,150 730,170 800,160" fill="none" opacity="0.8" stroke="#ffd3d4" stroke-width="1.8"></path>
+<!-- People Detected Path (Green) -->
+<path d="M0,170 C70,165 130,140 200,135 C270,130 330,155 400,120 C470,95 530,105 600,80 C670,60 730,110 800,100 L800,230 L0,230 Z" fill="url(#greenArea)"></path>
+<path d="M0,170 C70,165 130,140 200,135 C270,130 330,155 400,120 C470,95 530,105 600,80 C670,60 730,110 800,100" fill="none" stroke="#16ff9e" stroke-width="2.2"></path>
+<!-- Total / Vehicles Layer (Electric Cyan) -->
+<path d="M0,120 C70,115 130,95 200,88 C270,82 330,105 400,70 C470,45 530,58 600,24 C670,10 730,65 800,50 L800,230 L0,230 Z" fill="url(#cyanArea)"></path>
+<path d="M0,120 C70,115 130,95 200,88 C270,82 330,105 400,70 C470,45 530,58 600,24 C670,10 730,65 800,50" fill="none" stroke="#00d2ff" stroke-width="2.5"></path>
+<!-- Anomaly Flash Sparks -->
+<circle cx="600" cy="24" fill="#00d2ff" r="5" stroke="#090D18" stroke-width="2"></circle>
+<circle class="animate-ping" cx="600" cy="24" fill="none" opacity="0.6" r="11" stroke="#00d2ff" stroke-width="1.5"></circle>
+<!-- Day Labels Bottom Alignment -->
+<text fill="#859399" font-family="JetBrains Mono" font-size="11" x="20" y="255">Mon Nov 21</text>
+<text fill="#859399" font-family="JetBrains Mono" font-size="11" x="145" y="255">Tue Nov 22</text>
+<text fill="#859399" font-family="JetBrains Mono" font-size="11" x="275" y="255">Wed Nov 23</text>
+<text fill="#859399" font-family="JetBrains Mono" font-size="11" x="405" y="255">Thu Nov 24</text>
+<text fill="#859399" font-family="JetBrains Mono" font-size="11" x="535" y="255">Fri Nov 25</text>
+<text fill="#00d2ff" font-family="JetBrains Mono" font-size="11" font-weight="600" x="660" y="255">Sat Nov 26</text>
+<text fill="#859399" font-family="JetBrains Mono" font-size="11" x="750" y="255">Sun Nov 27</text>
+</svg>
+<!-- Interactive Tactical Hover Tooltip (Pinned at Sat Nov 26 Peak) -->
+<div class="absolute top-2 right-24 md:right-32 bg-surface-container-highest/95 backdrop-blur-xl border border-primary/30 p-space-sm rounded shadow-[0_0_20px_rgba(0,210,255,0.2)] max-w-xs z-20 pointer-events-none">
+<div class="flex items-center justify-between gap-space-md border-b border-surface-variant pb-1 mb-1">
+<span class="font-label-sm text-label-sm text-primary font-bold">SAT NOV 26 // 19:40 UTC</span>
+<span class="font-label-sm text-label-sm bg-error/20 text-error px-1 rounded uppercase">Anomaly Spike</span>
+</div>
+<div class="flex items-baseline justify-between mb-1">
+<span class="font-label-md text-label-md text-outline">Total Aggregate:</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">198,420 events</span>
+</div>
+<div class="grid grid-cols-2 gap-x-space-md gap-y-0.5 font-label-sm text-label-sm">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Vehicles:</span>
+<span class="text-on-surface font-mono">92.4k</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>People:</span>
+<span class="text-on-surface font-mono">68.2k</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Drones:</span>
+<span class="text-on-surface font-mono">32.1k</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-error"></span>Anomalies:</span>
+<span class="text-error font-mono font-bold">5.7k</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Bar Metrics -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-md border-t border-surface-container mt-space-sm">
+<div class="flex items-center gap-space-sm bg-surface-container px-space-md py-space-xs rounded">
+<span class="material-symbols-outlined text-title-sm text-primary">vertical_align_top</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Weekly Peak Ingestion</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">198.4k (Sat Nov 26)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container px-space-md py-space-xs rounded">
+<span class="material-symbols-outlined text-title-sm text-outline">vertical_align_bottom</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Weekly Valley Min</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">141.2k (Mon Nov 21)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container px-space-md py-space-xs rounded">
+<span class="material-symbols-outlined text-title-sm text-secondary-fixed">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase">Mean AI Confidence</span>
+<span class="font-label-md text-label-md text-secondary-fixed font-semibold">97.4% High Reliability</span>
+</div>
+</div>
+</div>
+</div>
+<!-- People vs Vehicle Comparative Analysis (4 cols) -->
+<div class="xl:col-span-4 bg-surface-container-low/90 backdrop-blur-md p-space-lg rounded shadow-md flex flex-col justify-between">
+<div class="flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Classification Share</span>
+<span class="material-symbols-outlined text-body-md text-outline">pie_chart</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold mt-0.5">Entity Distribution &amp; Velocity Profiling</h2>
+</div>
+<!-- Donut Radial Visual -->
+<div class="flex items-center justify-center my-space-md relative">
+<svg class="w-48 h-48 transform -rotate-90" viewbox="0 0 160 160">
+<!-- Background track -->
+<circle cx="80" cy="80" fill="transparent" r="62" stroke="#262a36" stroke-width="14"></circle>
+<!-- Vehicles (46.8% of ~389.5 circumference = ~182.3) -->
+<circle cx="80" cy="80" fill="transparent" r="62" stroke="#00d2ff" stroke-dasharray="182.3 389.5" stroke-dashoffset="0" stroke-width="14"></circle>
+<!-- People (34.3% = ~133.6) -->
+<circle cx="80" cy="80" fill="transparent" r="62" stroke="#16ff9e" stroke-dasharray="133.6 389.5" stroke-dashoffset="-182.3" stroke-width="14"></circle>
+<!-- Drones (14.2% = ~55.3) -->
+<circle cx="80" cy="80" fill="transparent" r="62" stroke="#ffd3d4" stroke-dasharray="55.3 389.5" stroke-dashoffset="-315.9" stroke-width="14"></circle>
+<!-- Wildlife/Other (4.7% = ~18.3) -->
+<circle cx="80" cy="80" fill="transparent" r="62" stroke="#859399" stroke-dasharray="18.3 389.5" stroke-dashoffset="-371.2" stroke-width="14"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-outline uppercase">Active Tracks</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">1.25M</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Target Identified</span>
+</div>
+</div>
+<!-- Entity Legend breakdown -->
+<div class="grid grid-cols-2 gap-space-xs font-label-sm text-label-sm mb-space-md">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-sm bg-primary-container"></span>
+<span class="text-on-surface">Vehicles: <strong class="text-on-surface">46.8%</strong></span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-sm bg-secondary-container"></span>
+<span class="text-on-surface">People: <strong class="text-on-surface">34.3%</strong></span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-sm bg-tertiary"></span>
+<span class="text-on-surface">Drones: <strong class="text-on-surface">14.2%</strong></span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-sm bg-outline"></span>
+<span class="text-on-surface">Wildlife/Other: <strong class="text-on-surface">4.7%</strong></span>
+</div>
+</div>
+<!-- Velocity & Dwell Comparative Bars -->
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-surface-container">
+<!-- Velocity -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline uppercase">Mean Target Velocity</span>
+<span class="text-on-surface font-mono">Ped 1.3 m/s | Veh 18.6 km/h | UAV 11.2 m/s</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full flex overflow-hidden">
+<div class="bg-secondary-container h-full" style="width: 25%"></div>
+<div class="bg-primary-container h-full" style="width: 50%"></div>
+<div class="bg-tertiary h-full" style="width: 25%"></div>
+</div>
+</div>
+<!-- Dwell Time -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline uppercase">Perimeter Dwell Index</span>
+<span class="text-on-surface font-mono">Ped: 4.8 min | Veh: 1.2 min</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1.5 rounded-full flex overflow-hidden">
+<div class="bg-secondary-container h-full" style="width: 75%"></div>
+<div class="bg-primary-container h-full" style="width: 25%"></div>
+</div>
+</div>
+<!-- Threat Rate -->
+<div class="flex items-center justify-between bg-surface-container px-space-sm py-1.5 rounded">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-body-md text-error">security_update_warning</span>
+<span class="font-label-sm text-label-sm text-outline uppercase">Corridor Threat Density</span>
+</div>
+<span class="font-label-sm text-label-sm font-mono text-error font-bold">0.42% Ped / 0.14% Veh</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Hourly Activity Heatmap Matrix (Full Width Card) -->
+<div class="bg-surface-container-low/90 backdrop-blur-md p-space-lg rounded shadow-md mb-space-lg flex flex-col">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm mb-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Spatial-Temporal Density</span>
+<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-space-xs py-0.5 rounded">HOURLY DISPERSION MATRIX</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold mt-0.5">24-Hour x 7-Day Activity Intensity Heatmap</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Distribution of neural motion triggers by hour of day (UTC) and day of week. Highlights peak congestion and night-time security anomalies.</p>
+</div>
+<!-- Callout on Friday Anomaly Trigger -->
+<div class="flex items-center gap-space-sm bg-surface-container px-space-md py-space-xs rounded self-start lg:self-auto border border-error/30 shadow-[0_0_12px_rgba(255,180,171,0.15)]">
+<span class="material-symbols-outlined text-title-sm text-error animate-pulse">crisis_alert</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-error font-bold uppercase">FLAGGED OUTLIER EVENT</span>
+<span class="font-label-sm text-label-sm text-on-surface font-mono">Fri 03:00 UTC — CAM 03 North Dock Anomaly Cluster (1,420 triggers)</span>
+</div>
+</div>
+</div>
+<!-- Heatmap Grid -->
+<div class="overflow-x-auto pb-space-xs">
+<div class="min-w-[840px] flex flex-col gap-1.5">
+<!-- Hour Markers Header -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 text-center font-label-sm text-label-sm text-outline mb-1">
+<span class="text-left font-mono">UTC</span>
+<span>00</span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span>
+<span>06</span><span>07</span><span>08</span><span>09</span><span>10</span><span>11</span>
+<span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span>
+<span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+</div>
+<!-- Monday Row -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono">MON</span>
+<div class="h-6 rounded-xs bg-[#171b27]" title="Mon 00:00: 42 events"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/60"></div>
+<div class="h-6 rounded-xs bg-primary-container/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/50"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+<!-- Tuesday Row -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono">TUE</span>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/50"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-secondary-container/90"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/50"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+<!-- Wednesday Row -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono">WED</span>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-primary-container/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/40"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+<!-- Thursday Row -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono">THU</span>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-primary-container/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/50"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+<!-- Friday Row (Spike at 03:00) -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono font-bold text-primary">FRI</span>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#93000a]/50"></div>
+<div class="h-6 rounded-xs bg-error shadow-[0_0_10px_#ffb4ab] ring-1 ring-white/50 cursor-pointer transform scale-110 z-10" title="Fri 03:00 UTC - CAM 03 North Dock Anomaly (1,420 triggers)"></div>
+<div class="h-6 rounded-xs bg-[#93000a]/70"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/60"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/50"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+<!-- Saturday Row (Spike at 02:00) -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono">SAT</span>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-error-container"></div>
+<div class="h-6 rounded-xs bg-[#93000a]/40"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-primary-container/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/60"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-secondary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container"></div>
+<div class="h-6 rounded-xs bg-primary-container/90"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/60"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+<!-- Sunday Row -->
+<div class="grid grid-cols-[64px_repeat(24,1fr)] gap-1 items-center">
+<span class="font-label-sm text-label-sm text-on-surface font-mono">SUN</span>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/30"></div>
+<div class="h-6 rounded-xs bg-primary-container/40"></div>
+<div class="h-6 rounded-xs bg-primary-container/60"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/80"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/60"></div>
+<div class="h-6 rounded-xs bg-primary-container/70"></div>
+<div class="h-6 rounded-xs bg-primary-container/60"></div>
+<div class="h-6 rounded-xs bg-primary-container/50"></div>
+<div class="h-6 rounded-xs bg-[#00566a]/40"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+<div class="h-6 rounded-xs bg-[#171b27]"></div>
+</div>
+</div>
+</div>
+<!-- Heatmap Legend -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-md border-t border-surface-container mt-space-sm font-label-sm text-label-sm text-outline">
+<div class="flex items-center gap-space-sm">
+<span>TRIGGER DENSITY:</span>
+<div class="flex items-center gap-1">
+<span class="w-3.5 h-3.5 rounded-xs bg-[#171b27]"></span>
+<span>Low (0 - 250)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="w-3.5 h-3.5 rounded-xs bg-[#00566a]/60"></span>
+<span>Moderate (250 - 1k)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="w-3.5 h-3.5 rounded-xs bg-primary-container/80"></span>
+<span>High (1k - 5k)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="w-3.5 h-3.5 rounded-xs bg-secondary-container"></span>
+<span>Peak Congestion (5k - 12k)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="w-3.5 h-3.5 rounded-xs bg-error"></span>
+<span class="text-error font-bold">Anomaly Alert (&gt;12k)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-primary font-mono">
+<span class="material-symbols-outlined text-body-md">sync</span>
+<span>HOURLY CHRONO MATRIX SYNCHRONIZED</span>
+</div>
+</div>
+</div>
+<!-- 4. Camera-Wise Detection Comparison & Node Performance (2-column layout) -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md">
+<!-- Left Panel: Optical Node Traffic & Threat Distribution (7 cols) -->
+<div class="xl:col-span-7 bg-surface-container-low/90 backdrop-blur-md p-space-lg rounded shadow-md flex flex-col justify-between">
+<div class="flex flex-col mb-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Node Metrics Hierarchy</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed bg-surface-container px-space-xs py-0.5 rounded font-mono">16/16 SENSORS ACTIVE</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold mt-0.5">Optical Node Traffic &amp; Threat Distribution</h2>
+</div>
+<!-- Ranked Nodes List -->
+<div class="flex flex-col gap-space-sm">
+<!-- Row 1: CAM 01 -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-1.5 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-mono text-primary font-bold">01</span>
+<span class="text-on-surface font-semibold">CAM 01 // Main Perimeter Gate</span>
+<span class="bg-primary/10 text-primary px-space-xs py-0.2 rounded font-label-sm text-label-sm">GATEWAY</span>
+</div>
+<div class="flex items-center gap-space-md font-mono">
+<span class="text-on-surface font-semibold">342,810 ev</span>
+<span class="text-secondary-fixed">99.1% conf</span>
+<span class="text-error font-bold">14 threats</span>
+<button class="text-outline hover:text-primary transition-colors text-label-sm flex items-center">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<!-- Row 2: CAM 03 -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-1.5 hover:bg-surface-container-high transition-colors border-l-2 border-error">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-mono text-error font-bold">02</span>
+<span class="text-on-surface font-semibold">CAM 03 // North Loading Dock</span>
+<span class="bg-error/20 text-error px-space-xs py-0.2 rounded font-label-sm text-label-sm font-bold">CRITICAL VECTOR</span>
+</div>
+<div class="flex items-center gap-space-md font-mono">
+<span class="text-on-surface font-semibold">289,450 ev</span>
+<span class="text-secondary-fixed">97.8% conf</span>
+<span class="text-error font-bold bg-error/10 px-1 rounded">38 threats</span>
+<button class="text-outline hover:text-primary transition-colors text-label-sm flex items-center">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 84%"></div>
+</div>
+</div>
+<!-- Row 3: CAM 07 -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-1.5 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-mono text-outline font-bold">03</span>
+<span class="text-on-surface font-semibold">CAM 07 // Sector B Corridor</span>
+<span class="bg-surface-container-high text-outline px-space-xs py-0.2 rounded font-label-sm text-label-sm">INTERNAL</span>
+</div>
+<div class="flex items-center gap-space-md font-mono">
+<span class="text-on-surface font-semibold">214,100 ev</span>
+<span class="text-secondary-fixed">99.4% conf</span>
+<span class="text-on-surface-variant">4 threats</span>
+<button class="text-outline hover:text-primary transition-colors text-label-sm flex items-center">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 62%"></div>
+</div>
+</div>
+<!-- Row 4: CAM 02 -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-1.5 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-mono text-outline font-bold">04</span>
+<span class="text-on-surface font-semibold">CAM 02 // Server Vault Alpha</span>
+<span class="bg-secondary/10 text-secondary-fixed px-space-xs py-0.2 rounded font-label-sm text-label-sm">MAX SEC</span>
+</div>
+<div class="flex items-center gap-space-md font-mono">
+<span class="text-on-surface font-semibold">168,900 ev</span>
+<span class="text-secondary-fixed">99.8% conf</span>
+<span class="text-on-surface-variant">1 threat</span>
+<button class="text-outline hover:text-primary transition-colors text-label-sm flex items-center">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-secondary-container h-full rounded-full" style="width: 49%"></div>
+</div>
+</div>
+<!-- Row 5: CAM 04 -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-1.5 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-mono text-outline font-bold">05</span>
+<span class="text-on-surface font-semibold">CAM 04 // Rooftop Helipad &amp; West</span>
+<span class="bg-surface-container-high text-outline px-space-xs py-0.2 rounded font-label-sm text-label-sm">AIRSPACE</span>
+</div>
+<div class="flex items-center gap-space-md font-mono">
+<span class="text-on-surface font-semibold">128,420 ev</span>
+<span class="text-secondary-fixed">96.5% conf</span>
+<span class="text-on-surface-variant">9 threats</span>
+<button class="text-outline hover:text-primary transition-colors text-label-sm flex items-center">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 37%"></div>
+</div>
+</div>
+<!-- Row 6: CAM 05 -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-1.5 hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-mono text-outline font-bold">06</span>
+<span class="text-on-surface font-semibold">CAM 05 // Fence South Outer Perimeter</span>
+<span class="bg-error/10 text-error px-space-xs py-0.2 rounded font-label-sm text-label-sm">FENCE LINE</span>
+</div>
+<div class="flex items-center gap-space-md font-mono">
+<span class="text-on-surface font-semibold">105,250 ev</span>
+<span class="text-secondary-fixed">94.2% conf</span>
+<span class="text-error font-bold">22 threats</span>
+<button class="text-outline hover:text-primary transition-colors text-label-sm flex items-center">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-error/80 h-full rounded-full" style="width: 30%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Panel: Neural Inference Efficiency & Accuracy Benchmarks (5 cols) -->
+<div class="xl:col-span-5 bg-surface-container-low/90 backdrop-blur-md p-space-lg rounded shadow-md flex flex-col justify-between">
+<div class="flex flex-col mb-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Edge Hardware &amp; Model</span>
+<span class="material-symbols-outlined text-body-md text-primary">memory</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold mt-0.5">Neural Inference Benchmarks</h2>
+</div>
+<!-- Key Metric Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md mb-space-md">
+<!-- False Alarm Reduction -->
+<div class="bg-surface-container p-space-md rounded flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase">False Alarm Reduction</span>
+<div class="my-space-xs">
+<span class="font-headline-lg text-headline-lg font-bold text-secondary-fixed">99.82%</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">840,210 foliage/shadow false triggers rejected</span>
+</div>
+<!-- Mean Latency -->
+<div class="bg-surface-container p-space-md rounded flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase">Mean Processing Latency</span>
+<div class="my-space-xs">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">12.8 ms</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">NPU pipeline across 16 sync streams</span>
+</div>
+</div>
+<!-- Additional Telemetry Blocks -->
+<div class="flex flex-col gap-space-sm bg-surface-container p-space-md rounded">
+<!-- Day vs Night Discrepancy -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline uppercase">Spectral Inference Confidence</span>
+<span class="text-on-surface font-mono">Day (98.6%) vs Night IR/Thermal (96.8%)</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden flex">
+<div class="bg-primary-container h-full" style="width: 50.5%"></div>
+<div class="bg-tertiary-container h-full" style="width: 49.5%"></div>
+</div>
+</div>
+<!-- Bandwidth & Forensic Pipeline -->
+<div class="flex items-center justify-between pt-space-xs border-t border-surface-container-high font-label-sm text-label-sm">
+<div class="flex items-center gap-space-xs text-outline">
+<span class="material-symbols-outlined text-body-md">storage</span>
+<span>INGESTION PAYLOAD:</span>
+<span class="text-on-surface font-mono font-bold">18.4 TB</span>
+</div>
+<span class="text-secondary-fixed font-mono uppercase">90-DAY FORENSIC RETENTION ACTIVE</span>
+</div>
+</div>
+<!-- Bottom System Status CTA / Verification Stamp -->
+<div class="flex items-center justify-between pt-space-md mt-space-sm border-t border-surface-container font-label-sm text-label-sm text-outline">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>NVIDIA TensorRT 10.2 // Zero Drift Detected</span>
+</div>
+<button class="text-primary hover:underline font-mono uppercase flex items-center gap-0.5">
+<span>Run Calibration Run</span>
+<span class="material-symbols-outlined text-body-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

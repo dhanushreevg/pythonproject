@@ -1,0 +1,25 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+instance/
+
+# Environment and secrets
+.env.*
+!.env.example
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Python backups
+*.bak
+*.backup
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log

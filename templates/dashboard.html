@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading">
+  <div><p class="eyebrow">OVERVIEW / LIVE DATA</p><h1>Your motion overview</h1><p class="page-description">A clear view of motion records stored by this MotionAI instance.</p></div>
+  <a class="button button-primary" href="{{ url_for('web.live_monitoring') }}">Start monitoring <span aria-hidden="true">→</span></a>
+</section>
+<p id="data-notice" class="notice" role="status">Loading stored activity…</p>
+<section class="metric-grid" aria-label="Motion activity summary">
+  <article class="metric-card"><span class="metric-label">TOTAL EVENTS</span><strong id="summary-total">—</strong><small>Records in this workspace</small></article>
+  <article class="metric-card"><span class="metric-label">DETECTED TODAY</span><strong id="summary-today">—</strong><small id="summary-date">UTC day</small></article>
+  <article class="metric-card"><span class="metric-label">MONITORING</span><strong id="summary-camera">Off</strong><small id="summary-camera-note">No camera active</small></article>
+  <article class="metric-card metric-card-accent"><span class="metric-label">DETECTION MODE</span><strong id="summary-status">—</strong><small>Motion regions only · no AI classifier</small></article>
+</section>
+<section class="dashboard-grid">
+  <article class="panel chart-panel">
+    <div class="panel-heading"><div><p class="eyebrow">TODAY / UTC</p><h2>Motion by hour</h2></div><span class="live-label"><span class="status-pip"></span>Stored events</span></div>
+    <div id="dashboard-hourly-chart" class="bar-chart" aria-label="Today's hourly motion activity chart"></div>
+  </article>
+  <article class="panel">
+    <div class="panel-heading"><div><p class="eyebrow">RECENT DAYS</p><h2>Daily activity</h2></div><a class="text-link" href="{{ url_for('web.analytics') }}">View analytics →</a></div>
+    <div id="dashboard-daily-chart" class="daily-chart" aria-label="Daily motion statistics"></div>
+  </article>
+</section>
+<section class="panel activity-panel">
+  <div class="panel-heading"><div><p class="eyebrow">LATEST RECORDS</p><h2>Recent activity</h2></div><a class="text-link" href="{{ url_for('web.detection_history') }}">All history →</a></div>
+  <div class="table-wrap"><table><thead><tr><th>TIME</th><th>EVENT</th><th>SOURCE</th><th>AREA</th><th></th></tr></thead><tbody id="recent-events"><tr><td colspan="5" class="empty-state">Loading activity…</td></tr></tbody></table></div>
+</section>
+{% endblock %}

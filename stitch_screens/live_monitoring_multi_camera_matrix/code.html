@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-highest":"#313441","surface-variant":"#313441","on-error-container":"#ffdad6","on-background":"#dfe2f2","on-tertiary-container":"#a1002d","outline-variant":"#3c494e","secondary-container":"#16ff9e","secondary-fixed":"#56ffa8","on-primary-container":"#00566a","on-secondary-fixed-variant":"#00522f","surface-dim":"#0f131e","tertiary-container":"#ffabaf","on-secondary-container":"#007243","surface":"#0f131e","surface-container-low":"#171b27","on-tertiary-fixed-variant":"#920028","tertiary-fixed":"#ffdada","secondary":"#f5fff4","inverse-surface":"#dfe2f2","outline":"#859399","primary-container":"#00d2ff","surface-tint":"#47d6ff","on-primary":"#003543","on-primary-fixed-variant":"#004e60","tertiary-fixed-dim":"#ffb3b6","primary-fixed-dim":"#47d6ff","on-tertiary-fixed":"#40000c","on-error":"#690005","error-container":"#93000a","on-secondary-fixed":"#002110","on-surface-variant":"#bbc9cf","tertiary":"#ffd3d4","background":"#0f131e","secondary-fixed-dim":"#00e38b","inverse-on-surface":"#2c303c","on-tertiary":"#68001a","error":"#ffb4ab","primary-fixed":"#b6ebff","on-secondary":"#00391f","inverse-primary":"#00677f","primary":"#a5e7ff","on-primary-fixed":"#001f28","on-surface":"#dfe2f2","surface-container":"#1b1f2b","surface-container-high":"#262a36","surface-bright":"#353945","surface-container-lowest":"#0a0e19"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-lg":"1.25rem","gutter-desktop":"1.5rem",gutter:"1rem","space-xl":"2rem","margin-desktop":"2rem","space-sm":"0.5rem",margin:"1rem","space-md":"0.75rem","space-xs":"0.25rem"},fontFamily:{"headline-lg":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"label-sm":["JetBrains Mono"],"label-md":["JetBrains Mono"],"headline-md":["Space Grotesk"],"title-sm":["Inter"],"body-md":["Inter"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Space Grotesk"],"headline-xl":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"]},fontSize:{"headline-lg":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-lg":["15px",{lineHeight:"22px",fontWeight:"400"}],"body-sm":["11px",{lineHeight:"16px",fontWeight:"400"}],"label-sm":["9px",{lineHeight:"12px",letterSpacing:"0.08em",fontWeight:"600"}],"label-md":["11px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",fontWeight:"600"}],"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"body-md":["13px",{lineHeight:"18px",fontWeight:"400"}],"label-lg":["13px",{lineHeight:"18px",letterSpacing:"0.04em",fontWeight:"500"}],"headline-lg-mobile":["22px",{lineHeight:"30px",letterSpacing:"-0.005em",fontWeight:"600"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest flex flex-col justify-between z-50 shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center justify-between bg-surface-container-low"><div class="flex items-center gap-space-sm"><img alt="MotionAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA_C6FBPlBzcXrEirwvsv8z8whywGhT9T_qbqs8UJO6wmmU52nXawLfMsJNlm-YcMcR55FnyfGmBVOPWxs3LOYW0KRsCHup_QOCThWjlubH85F0fo0UP9yS2n5ydxz3UZ4rUB3TpN59vT1Kmz6njvPg-ho2Kl8Rx10XESmmdegEOXlNitcP8q17z0GObJQ8I7OGTZWYSZnRDbnHU0SKmFsJiuzk2Sit17qMdM3vyVfWPA"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none">MotionAI</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase mt-space-xs">TACTICAL PLATFORM</span></div></div><span class="font-label-sm text-label-sm bg-surface-container text-primary-fixed-dim px-space-xs py-0.5 rounded tracking-widest uppercase">v3.4 ENT</span></div><div class="px-space-md pt-space-lg pb-space-xs"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Operational Surveillance</span></div><nav class="flex flex-col px-space-sm gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_16px_rgba(0,210,255,0.35)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-title-sm">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="live-monitoring" href="#"><span class="material-symbols-outlined text-title-sm">videocam</span><span>Live Monitoring</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="object-detection" href="#"><span class="material-symbols-outlined text-title-sm">radar</span><span>Object Detection</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="detection-history" href="#"><span class="material-symbols-outlined text-title-sm">manage_search</span><span>Detection History</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="analytics" href="#"><span class="material-symbols-outlined text-title-sm">monitoring</span><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="camera-settings" href="#"><span class="material-symbols-outlined text-title-sm">settings_input_component</span><span>Camera Settings</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-settings" href="#"><span class="material-symbols-outlined text-title-sm">tune</span><span>System Settings</span></a></nav></div><div class="p-space-sm bg-surface-container-low"><div class="flex items-center justify-between p-space-sm bg-surface-container rounded"><div class="flex items-center gap-space-sm"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpeNra1NZTy3TVGpMR3HyLsiLzttQSC1Ge4-EblrLQOwyMimg7TnokSnXfJ3lD1SS_3A36OKhvJr8ks1G575JhXpdCYJakV6xdh0HNwYt-6_EPY60VWAVR9tZmDR5HA1xyz2_CXdQITPXJFhoa84VnRWEpjsYgrg9A89Bevr0tqG5qnnZYGYt_px36WDudY2T8ZU63GVexOgukw34muLoQ1BWO7MlM5o2DSAB03ZNj"/><span class="absolute bottom-0 right-0 w-2 h-2 rounded-full bg-secondary-container ring-2 ring-surface-container"></span></div><div class="flex flex-col"><span class="font-title-sm text-body-md text-on-surface">Elena Rostova</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase">SecOps Lead</span></div></div><button class="p-space-xs text-outline hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-title-sm">more_vert</span></button></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.4)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Surveillance Network / Sector 4-A</span><span class="font-headline-md text-headline-md text-on-surface">Operational Console</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-secondary-fixed"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span>AI ENGINE 99.98%</span></div><div class="hidden lg:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-primary-fixed-dim"><span class="material-symbols-outlined text-body-md text-primary">cell_tower</span><span>16/16 STREAMS SYNC</span></div><div class="hidden md:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-outline"><span class="material-symbols-outlined text-body-md">speed</span><span>14ms</span></div><div class="relative flex items-center"><button class="p-space-xs text-outline hover:text-on-surface transition-colors relative"><span class="material-symbols-outlined text-headline-md">notifications</span><span class="absolute top-1 right-1 w-4 h-4 bg-error text-on-error font-label-sm text-label-sm rounded-full flex items-center justify-center font-bold">3</span></button></div><button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container px-space-md py-space-xs rounded font-headline-md text-body-md hover:bg-surface-tint transition-all shadow-[0_0_12px_rgba(0,210,255,0.4)]"><span class="material-symbols-outlined text-title-sm">flight_takeoff</span><span class="tracking-wide uppercase font-semibold">Deploy Drone Feed</span></button><div class="flex items-center gap-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpeNra1NZTy3TVGpMR3HyLsiLzttQSC1Ge4-EblrLQOwyMimg7TnokSnXfJ3lD1SS_3A36OKhvJr8ks1G575JhXpdCYJakV6xdh0HNwYt-6_EPY60VWAVR9tZmDR5HA1xyz2_CXdQITPXJFhoa84VnRWEpjsYgrg9A89Bevr0tqG5qnnZYGYt_px36WDudY2T8ZU63GVexOgukw34muLoQ1BWO7MlM5o2DSAB03ZNj"/><span class="material-symbols-outlined text-outline text-title-sm cursor-pointer hover:text-on-surface">expand_more</span></div></div></header><main class="w-full pt-16 bg-surface px-space-lg flex-1"><div class="flex flex-col w-full pb-space-xl">
+<!-- Interactive Script to highlight sidebar active route -->
+<script>
+    (function syncRoute() {
+      const navLinks = document.querySelectorAll('aside nav a');
+      navLinks.forEach(link => {
+        if (link.getAttribute('data-path') === 'live-monitoring') {
+          link.className = "flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md bg-primary-container text-on-primary-container font-semibold shadow-[0_0_16px_rgba(0,210,255,0.35)] transition-all";
+        } else {
+          link.className = "flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all";
+        }
+      });
+    })();
+  </script>
+<!-- TOP COMMAND & TACTICAL TELEMETRY DECK -->
+<header class="flex flex-col gap-space-md mb-space-lg">
+<!-- Breadcrumb, Matrix Title & Macro Status -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md bg-surface-container-low p-space-md rounded-xl shadow-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline tracking-widest uppercase">
+<span class="text-primary-container">SYS // TACTICAL</span>
+<span>/</span>
+<span>LIVE SURVEILLANCE</span>
+<span>/</span>
+<span class="text-secondary-fixed">MULTI-NODE MATRIX</span>
+</div>
+<div class="flex items-baseline gap-space-md mt-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Multi-Camera Live Monitoring</h1>
+<span class="hidden md:inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-secondary-fixed tracking-wider uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
+            DEFCON 4 SYNC
+          </span>
+</div>
+</div>
+<!-- Telemetry Strip -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm bg-surface-container-lowest p-space-sm rounded-lg">
+<div class="flex flex-col px-space-sm py-1 bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Streams</span>
+<span class="font-label-md text-label-md text-secondary-fixed flex items-center gap-1 font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+            4/4 ACTIVE
+          </span>
+</div>
+<div class="flex flex-col px-space-sm py-1 bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Bitrate</span>
+<span class="font-label-md text-label-md text-primary font-semibold">34.2 Mbps</span>
+</div>
+<div class="flex flex-col px-space-sm py-1 bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Latency</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">18 ms</span>
+</div>
+<div class="flex flex-col px-space-sm py-1 bg-surface-container-low rounded">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Inference</span>
+<span class="font-label-md text-label-md text-primary-fixed-dim font-semibold">60.0 FPS</span>
+</div>
+</div>
+</div>
+<!-- Sub-Command Operations & Filter Ribbon -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md bg-surface-container p-space-md rounded-xl shadow-md">
+<!-- Left: Mode Switchers & Toggles -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Master Stream Toggle Group -->
+<div class="inline-flex p-1 bg-surface-container-lowest rounded-lg">
+<button class="flex items-center gap-space-xs px-space-sm py-1 rounded bg-secondary-container text-on-secondary-container font-headline-md text-body-md font-semibold shadow-md transition-all" id="btnStartMonitoring">
+<span class="material-symbols-outlined text-title-sm">play_arrow</span>
+<span>ARM MATRIX</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-sm py-1 rounded text-on-surface-variant hover:text-error transition-all font-body-md text-body-md" id="btnStopMonitoring">
+<span class="material-symbols-outlined text-title-sm">stop</span>
+<span>DISARM</span>
+</button>
+</div>
+<div class="h-6 w-px bg-surface-variant hidden sm:block"></div>
+<!-- Layout Grids -->
+<div class="flex items-center gap-1 bg-surface-container-lowest p-1 rounded-lg">
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-primary-container font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-body-md">grid_view</span>
+<span class="font-semibold">2x2 GRID</span>
+</button>
+<button class="px-2.5 py-1 rounded text-outline hover:text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-body-md">apps</span>
+<span>3x3</span>
+</button>
+<button class="px-2.5 py-1 rounded text-outline hover:text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-body-md">splitscreen_top</span>
+<span>1+5 FOCUS</span>
+</button>
+<button class="px-2 py-1 rounded text-outline hover:text-on-surface font-label-sm text-label-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-body-md">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Right: Sensitivity & Filter Matrix -->
+<div class="flex flex-wrap items-center gap-space-md">
+<!-- AI Detection Sensitivity Slider Module -->
+<div class="flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-1.5 rounded-lg">
+<div class="flex flex-col">
+<div class="flex items-center justify-between gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">MOTION THRESHOLD</span>
+<span class="font-label-sm text-label-sm text-primary font-bold" id="sliderVal">75%</span>
+</div>
+<input class="w-32 accent-primary h-1 bg-surface-container-highest rounded cursor-pointer" id="sensSlider" max="100" min="10" oninput="document.getElementById('sliderVal').textContent = this.value + '%'" type="range" value="75"/>
+</div>
+<!-- Preset quick pills -->
+<div class="hidden sm:flex items-center gap-0.5 bg-surface-container-low p-0.5 rounded">
+<button class="px-1.5 py-0.5 rounded text-[10px] font-label-sm text-outline hover:text-on-surface" onclick="document.getElementById('sensSlider').value=50; document.getElementById('sliderVal').textContent='50%'">BAL</button>
+<button class="px-1.5 py-0.5 rounded text-[10px] font-label-sm bg-primary-container text-on-primary-container font-semibold" onclick="document.getElementById('sensSlider').value=75; document.getElementById('sliderVal').textContent='75%'">HIGH</button>
+<button class="px-1.5 py-0.5 rounded text-[10px] font-label-sm text-outline hover:text-on-surface" onclick="document.getElementById('sensSlider').value=95; document.getElementById('sliderVal').textContent='95%'">ULTRA</button>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-1.5 overflow-x-auto">
+<button class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold tracking-wider uppercase">ALL</button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-primary font-label-sm text-label-sm tracking-wider uppercase flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+            HUMANS [P]
+          </button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-secondary-fixed font-label-sm text-label-sm tracking-wider uppercase flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+            VEHICLES [V]
+          </button>
+<button class="px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-tertiary-container font-label-sm text-label-sm tracking-wider uppercase flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+            DRONES [D]
+          </button>
+</div>
+</div>
+</div>
+</header>
+<!-- 2x2 TACTICAL SURVEILLANCE GRID -->
+<main class="grid grid-cols-1 xl:grid-cols-2 gap-space-lg mb-space-lg">
+<!-- CAMERA 01: MAIN PERIMETER GATE -->
+<article class="flex flex-col bg-surface-container-low rounded-xl overflow-hidden shadow-2xl relative group">
+<!-- Camera Card Header Telemetry Strip -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container-lowest text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span>
+</span>
+<span class="font-headline-md text-body-md text-on-surface font-semibold tracking-wide">CAM 01 — MAIN PERIMETER GATE</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high px-1.5 py-0.5 rounded text-secondary-fixed">REC LIVE</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-outline">
+<span class="text-primary-fixed-dim font-semibold">4K UHD / 60FPS</span>
+<span>SIG: 98%</span>
+<span class="text-secondary-fixed">AI: LOCKED</span>
+</div>
+</div>
+<!-- Feed Container & Overlays -->
+<div class="relative w-full h-[360px] bg-surface-container-lowest overflow-hidden">
+<!-- Surveillance Feed Background Image -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Nocturnal tactical CCTV perimeter gate security view with cold blue volumetric security lights, wet asphalt road reflections, razor wire fencing and security barrier in high cinematic definition, high angle shot" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlOYx59Ec9bEzBk8z14Bzm6eOI0QGXNHFEGB56WlS4hnl-jIhfxxC6uFpVvuxtDA4hUDMKTWzG_T7Z-v7uhWgZBoAdnfQWzCWAvfXT9eGDB9FDW34vqhq6yyCryguNo96CRi_5XPxd8j9kQ-1jHGieD0wW_ZzMrU6enVkhA649yjPaG0OKiFtQpLySdU5cAn70r49xhIUHO1_Un6JTSAYU6_An-Ly2PktI1-ek0srn')"></div>
+<!-- High-Tech HUD Crosshairs & Grid Lines -->
+<div class="absolute inset-0 pointer-events-none opacity-40">
+<div class="absolute inset-x-8 top-1/2 h-px bg-primary/20"></div>
+<div class="absolute inset-y-8 left-1/2 w-px bg-primary/20"></div>
+<div class="absolute top-4 left-4 w-4 h-4 border-t-2 border-l-2 border-primary"></div>
+<div class="absolute top-4 right-4 w-4 h-4 border-t-2 border-r-2 border-primary"></div>
+<div class="absolute bottom-4 left-4 w-4 h-4 border-b-2 border-l-2 border-primary"></div>
+<div class="absolute bottom-4 right-4 w-4 h-4 border-b-2 border-r-2 border-primary"></div>
+</div>
+<!-- Top In-Stream HUD Readouts -->
+<div class="absolute top-3 left-4 right-4 flex items-center justify-between text-on-surface pointer-events-none font-label-sm text-label-sm">
+<div class="flex items-center gap-space-sm bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded">
+<span class="text-primary-container font-bold">UTC:</span>
+<span class="text-on-surface" id="utcClock01">2025-05-18 23:44:12.804</span>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded">
+<span>FOV: 120°</span>
+<span class="text-secondary-container">IR-FILTER: ON</span>
+<span class="text-primary">LUX: 0.12</span>
+</div>
+</div>
+<!-- AI Bounding Box 1: Person -->
+<div class="absolute top-24 left-20 w-36 h-56 pointer-events-auto group/box cursor-pointer">
+<div class="w-full h-full border border-primary-container/80 bg-primary/5 relative">
+<!-- Corner Brackets -->
+<span class="absolute -top-1 -left-1 w-2.5 h-2.5 border-t-2 border-l-2 border-primary-container"></span>
+<span class="absolute -top-1 -right-1 w-2.5 h-2.5 border-t-2 border-r-2 border-primary-container"></span>
+<span class="absolute -bottom-1 -left-1 w-2.5 h-2.5 border-b-2 border-l-2 border-primary-container"></span>
+<span class="absolute -bottom-1 -right-1 w-2.5 h-2.5 border-b-2 border-r-2 border-primary-container"></span>
+<!-- Top Tag -->
+<div class="absolute -top-6 left-0 bg-surface-container-lowest px-1.5 py-0.5 rounded flex items-center gap-1 font-label-sm text-label-sm shadow-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="text-primary font-bold">PERSON #8492</span>
+<span class="text-secondary-fixed">99.4%</span>
+</div>
+<!-- Bottom Telemetry readout -->
+<div class="absolute -bottom-5 right-0 bg-surface-container-lowest/90 px-1 py-0.5 rounded font-label-sm text-label-sm text-outline">
+              VEL: 1.2 m/s [SECTOR A]
+            </div>
+</div>
+</div>
+<!-- AI Bounding Box 2: Vehicle -->
+<div class="absolute top-36 right-16 w-52 h-40 pointer-events-auto cursor-pointer">
+<div class="w-full h-full border border-secondary-container/70 bg-secondary-container/5 relative">
+<span class="absolute -top-1 -left-1 w-2.5 h-2.5 border-t-2 border-l-2 border-secondary-container"></span>
+<span class="absolute -top-1 -right-1 w-2.5 h-2.5 border-t-2 border-r-2 border-secondary-container"></span>
+<span class="absolute -bottom-1 -left-1 w-2.5 h-2.5 border-b-2 border-l-2 border-secondary-container"></span>
+<span class="absolute -bottom-1 -right-1 w-2.5 h-2.5 border-b-2 border-r-2 border-secondary-container"></span>
+<div class="absolute -top-6 left-0 bg-surface-container-lowest px-1.5 py-0.5 rounded flex items-center gap-1 font-label-sm text-label-sm shadow-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+<span class="text-secondary-fixed font-bold">VEHICLE #104 [PATROL]</span>
+<span class="text-primary-fixed-dim">97.8%</span>
+</div>
+</div>
+</div>
+<!-- Live Card Action Bar Overlaid on Bottom Feed -->
+<div class="absolute bottom-3 left-4 right-4 flex items-center justify-between pointer-events-auto">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/90 backdrop-blur-md px-2 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Mute Audio">
+<span class="material-symbols-outlined text-body-md">volume_up</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-primary hover:bg-surface-container-high transition-colors" title="Trigger Perimeter Spotlight">
+<span class="material-symbols-outlined text-body-md">flashlight_on</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-secondary-fixed hover:bg-surface-container-high transition-colors" title="PTZ Joystick">
+<span class="material-symbols-outlined text-body-md">control_camera</span>
+</button>
+<div class="h-4 w-px bg-surface-variant mx-1"></div>
+<button class="flex items-center gap-1 text-[10px] font-label-sm bg-primary-container text-on-primary-container px-2 py-0.5 rounded font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary-container animate-ping"></span>
+              STREAM ON
+            </button>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest/90 backdrop-blur-md px-1.5 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Snapshot Frame">
+<span class="material-symbols-outlined text-body-md">photo_camera</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-primary transition-colors" title="Maximize Stream">
+<span class="material-symbols-outlined text-body-md">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- CAMERA 02: SERVER VAULT ALPHA -->
+<article class="flex flex-col bg-surface-container-low rounded-xl overflow-hidden shadow-2xl relative group">
+<!-- Header -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container-lowest text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span>
+</span>
+<span class="font-headline-md text-body-md text-on-surface font-semibold tracking-wide">CAM 02 — SERVER VAULT ALPHA</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high px-1.5 py-0.5 rounded text-primary-fixed-dim">IR ENHANCED</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-outline">
+<span class="text-primary-fixed-dim font-semibold">4K UHD / 60FPS</span>
+<span class="text-secondary-fixed flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">lock</span>
+            VAULT: LOCKED
+          </span>
+</div>
+</div>
+<!-- Feed Container -->
+<div class="relative w-full h-[360px] bg-surface-container-lowest overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="High-security subterranean data center server room with rows of dark obsidian rack towers, glowing turquoise and neon green LED indicators, polished reflective flooring, security camera perspective" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEY8IzVnUI3ScJbueJzCRNeTMLS8b5pykI1ZF0DTdF12dpJO97lKbX7ob8z_V983VbuHrxMxX20GL7TU3oyfsu4iJqXMLpof5PAfqLp5h4cZ0-Vgk21SxrxQh3WmPqLn5roEPZ8IassvydeO62LQi9MpbDyRSTyHTpsnQzcsiDVNDYUBvg8LVvkPxFTR30Zj8p1VdEHNP_AWHgzqu5WHcRrTIAaoKKkk8hPMabUJq0')"></div>
+<!-- Thermal HUD Graphic Overlay Filter -->
+<div class="absolute inset-0 bg-primary/5 pointer-events-none mix-blend-color-dodge"></div>
+<!-- In-Stream Readout -->
+<div class="absolute top-3 left-4 right-4 flex items-center justify-between text-on-surface pointer-events-none font-label-sm text-label-sm">
+<div class="flex items-center gap-space-sm bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded">
+<span class="text-primary-container font-bold">TEMP:</span>
+<span class="text-secondary-fixed">18.4°C NOMINAL</span>
+<span class="text-outline">HUMIDITY: 42%</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-secondary-fixed">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+<span>BIOMETRIC SCAN SYNC</span>
+</div>
+</div>
+<!-- Authorized Tech Bounding Box -->
+<div class="absolute top-20 right-28 w-44 h-64 pointer-events-auto">
+<div class="w-full h-full border border-secondary-container bg-secondary-container/10 relative">
+<span class="absolute -top-1 -left-1 w-2.5 h-2.5 border-t-2 border-l-2 border-secondary-container"></span>
+<span class="absolute -top-1 -right-1 w-2.5 h-2.5 border-t-2 border-r-2 border-secondary-container"></span>
+<span class="absolute -bottom-1 -left-1 w-2.5 h-2.5 border-b-2 border-l-2 border-secondary-container"></span>
+<span class="absolute -bottom-1 -right-1 w-2.5 h-2.5 border-b-2 border-r-2 border-secondary-container"></span>
+<!-- Badge -->
+<div class="absolute -top-7 left-0 bg-surface-container-lowest px-2 py-0.5 rounded flex items-center gap-1.5 font-label-sm text-label-sm shadow-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+<span class="text-secondary-fixed font-bold">TECH #220 [AUTH]</span>
+<span class="text-on-surface bg-surface-container-high px-1 rounded text-[9px]">98.7%</span>
+</div>
+<!-- Face Wireframe Reticle -->
+<div class="absolute top-3 left-12 w-16 h-16 rounded-full border border-dashed border-secondary-fixed flex items-center justify-center">
+<span class="text-[8px] font-label-sm text-secondary-fixed uppercase tracking-tight">FACE ID MATCH</span>
+</div>
+<div class="absolute -bottom-5 left-0 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded font-label-sm text-label-sm text-secondary-fixed">
+              PPE / HELMET: VERIFIED
+            </div>
+</div>
+</div>
+<!-- Bottom Controls -->
+<div class="absolute bottom-3 left-4 right-4 flex items-center justify-between pointer-events-auto">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/90 backdrop-blur-md px-2 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Thermal View Mode">
+<span class="material-symbols-outlined text-body-md text-primary">thermostat</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Door Override Lock">
+<span class="material-symbols-outlined text-body-md">lock</span>
+</button>
+<span class="text-[11px] font-label-sm text-outline pl-1">RACK AISLE B4</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest/90 backdrop-blur-md px-1.5 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Snapshot">
+<span class="material-symbols-outlined text-body-md">photo_camera</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-primary transition-colors" title="Fullscreen">
+<span class="material-symbols-outlined text-body-md">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- CAMERA 03: NORTH LOADING DOCK (ALARM STATE) -->
+<article class="flex flex-col bg-surface-container-low rounded-xl overflow-hidden shadow-2xl relative group ring-1 ring-error/40">
+<!-- Header with Alert Badge -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-error-container/30 text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-90"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span>
+</span>
+<span class="font-headline-md text-body-md text-error font-semibold tracking-wide">CAM 03 — NORTH LOADING DOCK</span>
+<span class="font-label-sm text-label-sm bg-error text-on-error px-2 py-0.5 rounded font-bold uppercase tracking-wider animate-pulse">TRIPWIRE VIOLATION</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm">
+<span class="text-error font-semibold">1440p / 60FPS</span>
+<span class="text-on-error-container bg-error/20 px-1.5 py-0.5 rounded">ZONE C-BREACH</span>
+</div>
+</div>
+<!-- Feed Container -->
+<div class="relative w-full h-[360px] bg-surface-container-lowest overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Industrial warehouse exterior loading dock at dusk with industrial overhead floodlights, roll-up metallic garage bay doors, warning hazard floor paint, high angle surveillance camera view" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDiQlJkbwKw0bdjY9Y7Fce3ApGJJf761EN5LDEvR8eohvswt-yQOfgqvFb3pM8hPz3Qa2DYROyAFKpwjd_gxgzTCSyRb0M2udmp7N2E82_EEp7cL8KSgokWoZtmF01jkAjNPqVVfLz9dihhyZcNo1o-hUnIoabkkBwXCMj1RuWUeJIbEa26u1xTAMotZNXUl_w3SzvVimjcviECJR8CsYQzSx_34kFQRYzly-ZukqmD')"></div>
+<!-- Virtual Tripwire Overlay (Dashed Warning Red Line) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none">
+<!-- Intrusion Laser Tripwire -->
+<line class="opacity-90" stroke="#FF3B5C" stroke-dasharray="8 4" stroke-width="2" x1="0" x2="800" y1="230" y2="190"></line>
+<line class="opacity-20 blur-sm" stroke="#FF3B5C" stroke-width="8" x1="0" x2="800" y1="230" y2="190"></line>
+<!-- Tripwire Label -->
+<rect class="opacity-90" fill="#0A0E19" height="18" rx="2" width="130" x="24" y="208"></rect>
+<text fill="#FFB4AB" font-family="JetBrains Mono" font-size="10" font-weight="600" x="30" y="221">VIRTUAL TRIPWIRE-01</text>
+</svg>
+<!-- Warning Vehicle Bounding Box -->
+<div class="absolute top-28 left-48 w-64 h-48 pointer-events-auto">
+<div class="w-full h-full border-2 border-error bg-error/15 relative shadow-[0_0_24px_rgba(255,59,92,0.35)] animate-pulse">
+<span class="absolute -top-1.5 -left-1.5 w-3 h-3 border-t-2 border-l-2 border-error"></span>
+<span class="absolute -top-1.5 -right-1.5 w-3 h-3 border-t-2 border-r-2 border-error"></span>
+<span class="absolute -bottom-1.5 -left-1.5 w-3 h-3 border-b-2 border-l-2 border-error"></span>
+<span class="absolute -bottom-1.5 -right-1.5 w-3 h-3 border-b-2 border-r-2 border-error"></span>
+<!-- Badge -->
+<div class="absolute -top-8 left-0 bg-error text-on-error px-2 py-0.5 rounded flex items-center gap-1.5 font-label-sm text-label-sm font-bold shadow-lg">
+<span class="material-symbols-outlined text-[12px]">warning</span>
+<span>UNSCHEDULED VEHICLE</span>
+<span class="bg-black/30 px-1 rounded">96.1%</span>
+</div>
+<!-- Context Tag -->
+<div class="absolute -bottom-6 left-0 bg-surface-container-lowest px-2 py-0.5 rounded font-label-sm text-label-sm text-error font-semibold border-l-2 border-error">
+              TRIPWIRE #1 BREACHED (3.8s AGO)
+            </div>
+</div>
+</div>
+<!-- Quick Intervention Bottom Floating Bar -->
+<div class="absolute bottom-3 left-4 right-4 flex items-center justify-between pointer-events-auto">
+<div class="flex items-center gap-2">
+<button class="flex items-center gap-1.5 bg-error text-on-error px-3 py-1.5 rounded font-headline-md text-body-md font-semibold hover:bg-error-container transition-all shadow-[0_0_16px_rgba(255,59,92,0.4)]">
+<span class="material-symbols-outlined text-title-sm">local_police</span>
+<span>DISPATCH PATROL TEAM</span>
+</button>
+<button class="bg-surface-container-lowest/90 backdrop-blur-md text-on-surface px-2.5 py-1.5 rounded font-body-md text-body-md hover:bg-surface-container-high transition-colors">
+              Sound Alarm
+            </button>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest/90 backdrop-blur-md px-1.5 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Lockdown Gate 03">
+<span class="material-symbols-outlined text-body-md text-error">door_sliding</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-primary transition-colors" title="Fullscreen">
+<span class="material-symbols-outlined text-body-md">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- CAMERA 04: ROOFTOP DRONE HELIPAD & PERIMETER WEST -->
+<article class="flex flex-col bg-surface-container-low rounded-xl overflow-hidden shadow-2xl relative group">
+<!-- Header -->
+<div class="flex items-center justify-between px-space-md py-space-sm bg-surface-container-lowest text-on-surface">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2.5 w-2.5 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span>
+</span>
+<span class="font-headline-md text-body-md text-on-surface font-semibold tracking-wide">CAM 04 — ROOFTOP HELIPAD &amp; WEST</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high px-1.5 py-0.5 rounded text-secondary-fixed">AERIAL DOCK</span>
+</div>
+<div class="flex items-center gap-space-md font-label-sm text-label-sm text-outline">
+<span class="text-primary-fixed-dim font-semibold">4K UHD / 60FPS</span>
+<span>WIND: 12KT / WNW</span>
+<span class="text-primary">AZM: 245° SW</span>
+</div>
+</div>
+<!-- Feed Container -->
+<div class="relative w-full h-[360px] bg-surface-container-lowest overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Rooftop helipad surveillance camera perspective at twilight over city skyline with illuminated octagonal landing pad, radio transmission antennas, cold dramatic architectural lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaHL_ztPLHXhqxWtMY3Ut0GOTivkgFknXAQGfpW9_9EnWJxEyg022H-XtjEl5vAAqpB3s7bVyU-qdwc-6oMD65WqiwEuiF1Ub_fogvC698D3eWf89XJUIRIV9fB05TeauXyWg9G4fOpiUur1tWhRXan98Wimt9icJefV8rx6QS5FZYntUjVM-pPyRc03BMYtjULbBnlqml8JWThBq_A3xECLr1pr-BC6GptHttMNng')"></div>
+<!-- Drone Telemetry Compass HUD Overlay -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center opacity-30">
+<div class="w-48 h-48 rounded-full border border-primary/40 flex items-center justify-center">
+<div class="w-24 h-24 rounded-full border border-primary/20"></div>
+<div class="absolute top-2 font-label-sm text-label-sm text-primary">N</div>
+<div class="absolute bottom-2 font-label-sm text-label-sm text-primary">S</div>
+<div class="absolute left-2 font-label-sm text-label-sm text-primary">W</div>
+<div class="absolute right-2 font-label-sm text-label-sm text-primary">E</div>
+</div>
+</div>
+<!-- Floating Autonomous Drone Target Reticle -->
+<div class="absolute top-20 left-36 w-48 h-32 pointer-events-auto">
+<div class="w-full h-full border border-primary-container bg-primary-container/10 relative">
+<span class="absolute -top-1 -left-1 w-2.5 h-2.5 border-t-2 border-l-2 border-primary-container"></span>
+<span class="absolute -top-1 -right-1 w-2.5 h-2.5 border-t-2 border-r-2 border-primary-container"></span>
+<span class="absolute -bottom-1 -left-1 w-2.5 h-2.5 border-b-2 border-l-2 border-primary-container"></span>
+<span class="absolute -bottom-1 -right-1 w-2.5 h-2.5 border-b-2 border-r-2 border-primary-container"></span>
+<!-- Top Tag -->
+<div class="absolute -top-6 left-0 bg-surface-container-lowest px-2 py-0.5 rounded flex items-center gap-1 font-label-sm text-label-sm shadow-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+<span class="text-primary font-bold">UAV-04 [SKYWATCH]</span>
+<span class="text-secondary-fixed">DOCKING</span>
+</div>
+<!-- Altitude / Battery Badge -->
+<div class="absolute -bottom-6 left-0 bg-surface-container-lowest/90 px-1.5 py-0.5 rounded font-label-sm text-label-sm text-outline flex items-center gap-2">
+<span>ALT: 24m</span>
+<span class="text-secondary-fixed font-bold">BAT: 84%</span>
+</div>
+</div>
+</div>
+<!-- Bottom Controls -->
+<div class="absolute bottom-3 left-4 right-4 flex items-center justify-between pointer-events-auto">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/90 backdrop-blur-md px-2 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Rooftop Beacon Lights">
+<span class="material-symbols-outlined text-body-md text-primary-container">wb_iridescent</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Return to Home">
+<span class="material-symbols-outlined text-body-md">flight_land</span>
+</button>
+<span class="text-[11px] font-label-sm text-outline pl-1">PAD #02 ACTIVE</span>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest/90 backdrop-blur-md px-1.5 py-1 rounded">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" title="Telemetry History">
+<span class="material-symbols-outlined text-body-md">timeline</span>
+</button>
+<button class="p-1 rounded text-outline hover:text-primary transition-colors" title="Fullscreen">
+<span class="material-symbols-outlined text-body-md">fullscreen</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+</main>
+<!-- LOWER SECTION: LIVE INCIDENT TICKER & TACTICAL PTZ JOYSTICK CONTROLLER -->
+<footer class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Incident Stream / Event Feed (8 Cols) -->
+<section class="lg:col-span-8 flex flex-col bg-surface-container p-space-md rounded-xl shadow-xl">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm bg-surface-container border-b-0">
+<div class="flex items-center gap-space-sm">
+<span class="flex h-2 w-2 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<h2 class="font-headline-md text-body-md text-on-surface font-semibold tracking-wide">REAL-TIME INCIDENT FEED</h2>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-outline px-1.5 py-0.5 rounded">BUFFER: 38 EVENTS</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-outline uppercase">AUTOSCROLL: ACTIVE</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-title-sm">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Feed Rows -->
+<div class="flex flex-col gap-space-xs overflow-y-auto max-h-56">
+<!-- Critical Event Item -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-sm rounded bg-surface-container-high/60 hover:bg-surface-container-high transition-colors">
+<div class="flex items-start sm:items-center gap-space-sm min-w-0">
+<span class="p-1 rounded bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-title-sm">fmd_bad</span>
+</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-md text-body-md text-error font-semibold">CRITICAL INTRUSION</span>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest px-1.5 rounded text-outline">CAM 03</span>
+<span class="font-label-sm text-label-sm text-outline">NORTH LOADING DOCK</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Virtual tripwire crossed by unscheduled commercial truck. No pre-clearance found in ERP log.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-end sm:self-center shrink-0">
+<span class="font-label-sm text-label-sm text-outline">23:44:09</span>
+<button class="px-2.5 py-1 rounded bg-error text-on-error font-label-sm text-label-sm font-semibold hover:bg-error-container transition-all">FOCUS CAM</button>
+<button class="px-2 py-1 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm">ACK</button>
+</div>
+</div>
+<!-- Authorized Person Identified Item -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-sm rounded bg-surface-container-low hover:bg-surface-container-high transition-colors">
+<div class="flex items-start sm:items-center gap-space-sm min-w-0">
+<span class="p-1 rounded bg-primary-container/20 text-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-title-sm">badge</span>
+</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-md text-body-md text-primary font-semibold">PERSON IDENTIFIED</span>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest px-1.5 rounded text-outline">CAM 01</span>
+<span class="font-label-sm text-label-sm text-outline">PERIMETER GATE</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">SecOps Lead Elena Rostova badge check passed (ID #8492). NFC reader synced.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-end sm:self-center shrink-0">
+<span class="font-label-sm text-label-sm text-outline">23:43:51</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm">VIEW CLIP</button>
+</div>
+</div>
+<!-- Safety / PPE Verification Item -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm p-space-sm rounded bg-surface-container-low hover:bg-surface-container-high transition-colors">
+<div class="flex items-start sm:items-center gap-space-sm min-w-0">
+<span class="p-1 rounded bg-secondary-container/20 text-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-title-sm">health_and_safety</span>
+</span>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-md text-body-md text-secondary-fixed font-semibold">HELMET &amp; PPE VERIFIED</span>
+<span class="font-label-sm text-label-sm bg-surface-container-lowest px-1.5 rounded text-outline">CAM 02</span>
+<span class="font-label-sm text-label-sm text-outline">SERVER VAULT</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Technician #220 passed hardhat and anti-static vest vision inference tests (100% compliance).</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-end sm:self-center shrink-0">
+<span class="font-label-sm text-label-sm text-outline">23:42:18</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm">LOG</button>
+</div>
+</div>
+</div>
+</section>
+<!-- PTZ Hardware Remote & Focus Controller (4 Cols) -->
+<aside class="lg:col-span-4 flex flex-col bg-surface-container p-space-md rounded-xl shadow-xl justify-between">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-title-sm text-primary">control_camera</span>
+<h2 class="font-headline-md text-body-md text-on-surface font-semibold">HARDWARE PTZ CONSOLE</h2>
+</div>
+<select class="bg-surface-container-lowest text-on-surface font-label-sm text-label-sm px-2 py-1 rounded cursor-pointer" id="ptzCamSelect">
+<option>TARGET: CAM 01 (PERIMETER)</option>
+<option>TARGET: CAM 02 (VAULT)</option>
+<option selected="">TARGET: CAM 03 (DOCK)</option>
+<option>TARGET: CAM 04 (HELIPAD)</option>
+</select>
+</div>
+<!-- PTZ Directional Joystick & Zoom Hub -->
+<div class="flex items-center justify-around my-space-sm">
+<!-- Directional D-Pad -->
+<div class="relative w-28 h-28 bg-surface-container-lowest rounded-full p-2 flex items-center justify-center shadow-inner">
+<button class="absolute top-1 text-outline hover:text-primary transition-colors p-1" title="Tilt Up">
+<span class="material-symbols-outlined text-title-sm">expand_less</span>
+</button>
+<button class="absolute bottom-1 text-outline hover:text-primary transition-colors p-1" title="Tilt Down">
+<span class="material-symbols-outlined text-title-sm">expand_more</span>
+</button>
+<button class="absolute left-1 text-outline hover:text-primary transition-colors p-1" title="Pan Left">
+<span class="material-symbols-outlined text-title-sm">chevron_left</span>
+</button>
+<button class="absolute right-1 text-outline hover:text-primary transition-colors p-1" title="Pan Right">
+<span class="material-symbols-outlined text-title-sm">chevron_right</span>
+</button>
+<!-- Center Reset Button -->
+<button class="w-8 h-8 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container text-outline flex items-center justify-center transition-all font-label-sm text-[10px]">
+            CTR
+          </button>
+</div>
+<!-- Zoom & Focus Sliders -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-[10px] text-outline w-10">ZOOM</span>
+<div class="inline-flex rounded bg-surface-container-lowest p-0.5">
+<button class="px-2 py-0.5 rounded text-outline hover:text-on-surface font-label-sm text-[11px]">-</button>
+<span class="px-2 py-0.5 font-label-sm text-[11px] text-primary font-bold">1.4x</span>
+<button class="px-2 py-0.5 rounded text-outline hover:text-on-surface font-label-sm text-[11px]">+</button>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-[10px] text-outline w-10">FOCUS</span>
+<div class="inline-flex rounded bg-surface-container-lowest p-0.5">
+<button class="px-1.5 py-0.5 rounded text-outline hover:text-on-surface font-label-sm text-[10px]">AUTO</button>
+<button class="px-1.5 py-0.5 rounded bg-surface-container-high text-secondary-fixed font-label-sm text-[10px]">LOCK</button>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-[10px] text-outline w-10">PRESET</span>
+<div class="flex gap-1">
+<button class="px-1.5 py-0.5 rounded bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-sm text-[10px]">P1</button>
+<button class="px-1.5 py-0.5 rounded bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-sm text-[10px]">P2</button>
+<button class="px-1.5 py-0.5 rounded bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-sm text-[10px]">P3</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Action Footprint -->
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-lowest p-space-xs rounded">
+<span class="font-label-sm text-label-sm text-outline">NODE PING: 11ms</span>
+<button class="font-label-sm text-label-sm text-primary hover:underline uppercase">Calibrate Reticle</button>
+</div>
+</aside>
+</footer>
+<!-- Micro-interaction JS to update clock dynamically -->
+<script>
+    (function runSurveillanceClock() {
+      const clockEl = document.getElementById('utcClock01');
+      if (!clockEl) return;
+      setInterval(() => {
+        const now = new Date();
+        const iso = now.toISOString().replace('T', ' ').replace('Z', '');
+        clockEl.textContent = iso;
+      }, 500);
+    })();
+  </script>
+</div></main></div></body></html>

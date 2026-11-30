@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-highest":"#313441","surface-variant":"#313441","on-error-container":"#ffdad6","on-background":"#dfe2f2","on-tertiary-container":"#a1002d","outline-variant":"#3c494e","secondary-container":"#16ff9e","secondary-fixed":"#56ffa8","on-primary-container":"#00566a","on-secondary-fixed-variant":"#00522f","surface-dim":"#0f131e","tertiary-container":"#ffabaf","on-secondary-container":"#007243","surface":"#0f131e","surface-container-low":"#171b27","on-tertiary-fixed-variant":"#920028","tertiary-fixed":"#ffdada","secondary":"#f5fff4","inverse-surface":"#dfe2f2","outline":"#859399","primary-container":"#00d2ff","surface-tint":"#47d6ff","on-primary":"#003543","on-primary-fixed-variant":"#004e60","tertiary-fixed-dim":"#ffb3b6","primary-fixed-dim":"#47d6ff","on-tertiary-fixed":"#40000c","on-error":"#690005","error-container":"#93000a","on-secondary-fixed":"#002110","on-surface-variant":"#bbc9cf","tertiary":"#ffd3d4","background":"#0f131e","secondary-fixed-dim":"#00e38b","inverse-on-surface":"#2c303c","on-tertiary":"#68001a","error":"#ffb4ab","primary-fixed":"#b6ebff","on-secondary":"#00391f","inverse-primary":"#00677f","primary":"#a5e7ff","on-primary-fixed":"#001f28","on-surface":"#dfe2f2","surface-container":"#1b1f2b","surface-container-high":"#262a36","surface-bright":"#353945","surface-container-lowest":"#0a0e19"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-lg":"1.25rem","gutter-desktop":"1.5rem",gutter:"1rem","space-xl":"2rem","margin-desktop":"2rem","space-sm":"0.5rem",margin:"1rem","space-md":"0.75rem","space-xs":"0.25rem"},fontFamily:{"headline-lg":["Space Grotesk"],"body-lg":["Inter"],"body-sm":["Inter"],"label-sm":["JetBrains Mono"],"label-md":["JetBrains Mono"],"headline-md":["Space Grotesk"],"title-sm":["Inter"],"body-md":["Inter"],"label-lg":["JetBrains Mono"],"headline-lg-mobile":["Space Grotesk"],"headline-xl":["Space Grotesk"],"headline-xl-mobile":["Space Grotesk"]},fontSize:{"headline-lg":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-lg":["15px",{lineHeight:"22px",fontWeight:"400"}],"body-sm":["11px",{lineHeight:"16px",fontWeight:"400"}],"label-sm":["9px",{lineHeight:"12px",letterSpacing:"0.08em",fontWeight:"600"}],"label-md":["11px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"500"}],"headline-md":["20px",{lineHeight:"28px",fontWeight:"600"}],"title-sm":["16px",{lineHeight:"24px",fontWeight:"600"}],"body-md":["13px",{lineHeight:"18px",fontWeight:"400"}],"label-lg":["13px",{lineHeight:"18px",letterSpacing:"0.04em",fontWeight:"500"}],"headline-lg-mobile":["22px",{lineHeight:"30px",letterSpacing:"-0.005em",fontWeight:"600"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-xl-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.01em",fontWeight:"700"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest flex flex-col justify-between z-50 shadow-[0_1px_8px_rgba(0,0,0,0.5)]"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center justify-between bg-surface-container-low"><div class="flex items-center gap-space-sm"><img alt="MotionAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA_C6FBPlBzcXrEirwvsv8z8whywGhT9T_qbqs8UJO6wmmU52nXawLfMsJNlm-YcMcR55FnyfGmBVOPWxs3LOYW0KRsCHup_QOCThWjlubH85F0fo0UP9yS2n5ydxz3UZ4rUB3TpN59vT1Kmz6njvPg-ho2Kl8Rx10XESmmdegEOXlNitcP8q17z0GObJQ8I7OGTZWYSZnRDbnHU0SKmFsJiuzk2Sit17qMdM3vyVfWPA"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-primary leading-none">MotionAI</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase mt-space-xs">TACTICAL PLATFORM</span></div></div><span class="font-label-sm text-label-sm bg-surface-container text-primary-fixed-dim px-space-xs py-0.5 rounded tracking-widest uppercase">v3.4 ENT</span></div><div class="px-space-md pt-space-lg pb-space-xs"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Operational Surveillance</span></div><nav class="flex flex-col px-space-sm gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_16px_rgba(0,210,255,0.35)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="dashboard" href="#"><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="live-monitoring" href="#"><span>Live Monitoring</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="object-detection" href="#"><span>Object Detection</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded transition-all bg-primary-container text-on-primary-container font-semibold shadow-[0_0_16px_rgba(0,210,255,0.35)]" data-path="detection-history" href="#"><span>Detection History</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="analytics" href="#"><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="camera-settings" href="#"><span>Camera Settings</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="system-settings" href="#"><span>System Settings</span></a></nav></div><div class="p-space-sm bg-surface-container-low"><div class="flex items-center justify-between p-space-sm bg-surface-container rounded"><div class="flex items-center gap-space-sm"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpeNra1NZTy3TVGpMR3HyLsiLzttQSC1Ge4-EblrLQOwyMimg7TnokSnXfJ3lD1SS_3A36OKhvJr8ks1G575JhXpdCYJakV6xdh0HNwYt-6_EPY60VWAVR9tZmDR5HA1xyz2_CXdQITPXJFhoa84VnRWEpjsYgrg9A89Bevr0tqG5qnnZYGYt_px36WDudY2T8ZU63GVexOgukw34muLoQ1BWO7MlM5o2DSAB03ZNj"/><span class="absolute bottom-0 right-0 w-2 h-2 rounded-full bg-secondary-container ring-2 ring-surface-container"></span></div><div class="flex flex-col"><span class="font-title-sm text-body-md text-on-surface">Elena Rostova</span><span class="font-label-sm text-label-sm text-outline tracking-wider uppercase">SecOps Lead</span></div></div><button class="p-space-xs text-outline hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-title-sm">more_vert</span></button></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.4)] flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Surveillance Network / Sector 4-A</span><span class="font-headline-md text-headline-md text-on-surface">Operational Console</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-secondary-fixed"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary-container"></span></span><span>AI ENGINE 99.98%</span></div><div class="hidden lg:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-primary-fixed-dim"><span class="material-symbols-outlined text-body-md text-primary">cell_tower</span><span>16/16 STREAMS SYNC</span></div><div class="hidden md:flex items-center gap-space-xs bg-surface-container px-space-sm py-1 rounded font-label-md text-label-md text-outline"><span class="material-symbols-outlined text-body-md">speed</span><span>14ms</span></div><div class="relative flex items-center"><button class="p-space-xs text-outline hover:text-on-surface transition-colors relative"><span class="material-symbols-outlined text-headline-md">notifications</span><span class="absolute top-1 right-1 w-4 h-4 bg-error text-on-error font-label-sm text-label-sm rounded-full flex items-center justify-center font-bold">3</span></button></div><button class="flex items-center gap-space-xs bg-primary-container text-on-primary-container px-space-md py-space-xs rounded font-headline-md text-body-md hover:bg-surface-tint transition-all shadow-[0_0_12px_rgba(0,210,255,0.4)]"><span class="material-symbols-outlined text-title-sm">flight_takeoff</span><span class="tracking-wide uppercase font-semibold">Deploy Drone Feed</span></button><div class="flex items-center gap-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpeNra1NZTy3TVGpMR3HyLsiLzttQSC1Ge4-EblrLQOwyMimg7TnokSnXfJ3lD1SS_3A36OKhvJr8ks1G575JhXpdCYJakV6xdh0HNwYt-6_EPY60VWAVR9tZmDR5HA1xyz2_CXdQITPXJFhoa84VnRWEpjsYgrg9A89Bevr0tqG5qnnZYGYt_px36WDudY2T8ZU63GVexOgukw34muLoQ1BWO7MlM5o2DSAB03ZNj"/><span class="material-symbols-outlined text-outline text-title-sm cursor-pointer hover:text-on-surface">expand_more</span></div></div></header><main class="w-full pt-16 bg-surface px-space-lg flex-1"><div class="flex flex-col w-full pb-space-xl">
+<!-- Top Breadcrumb & Actions Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md py-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm tracking-widest text-outline">
+<span class="text-primary">SYS</span>
+<span>//</span>
+<span>TACTICAL</span>
+<span>/</span>
+<span>AUDIT &amp; FORENSICS</span>
+<span>/</span>
+<span class="text-on-surface">DETECTION HISTORY</span>
+<span class="ml-space-sm inline-flex items-center gap-1.5 px-space-xs py-0.5 rounded bg-surface-container-high text-secondary-fixed">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
+          DATABASE_SYNCED // 1.2M RECORDS
+        </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight flex items-center gap-space-sm">
+        Detection History &amp; Incident Forensics
+        <span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-highest text-primary-fixed-dim">LIVE LEDGER</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        Search, filter, and inspect verified neural inference logs across all optical nodes with synchronized telemetry playback and forensic metadata.
+      </p>
+</div>
+<!-- Action Bar Controls -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low px-space-sm py-1.5 rounded shadow-sm">
+<span class="font-label-sm text-label-sm text-outline mr-space-xs uppercase">Live Feed Sync</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="feed-sync-toggle" type="checkbox"/>
+<div class="w-8 h-4 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-primary-container after:rounded-full after:h-3 after:w-3 after:transition-all peer-checked:bg-on-primary-container"></div>
+</label>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs bg-surface-container-high hover:bg-surface-bright text-on-surface font-headline-md text-body-md rounded shadow-sm transition-all">
+<span class="material-symbols-outlined text-title-sm text-secondary-fixed">done_all</span>
+<span>Batch Acknowledge</span>
+</button>
+<div class="relative group">
+<button class="flex items-center gap-space-xs px-space-md py-space-xs bg-primary-container text-on-primary-container font-headline-md text-body-md rounded shadow-md hover:bg-surface-tint transition-all">
+<span class="material-symbols-outlined text-title-sm">file_download</span>
+<span>Export CSV / JSON</span>
+<span class="material-symbols-outlined text-body-sm">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Summary Metrics Strip (4 Compact Cyber Telemetry Cards) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md my-space-md">
+<!-- Stat 1 -->
+<div class="bg-surface-container-low/80 backdrop-blur-md p-space-md rounded flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary/5 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Total Logged Events (Today)</span>
+<span class="material-symbols-outlined text-primary text-title-sm">dataset</span>
+</div>
+<div class="mt-space-sm flex items-baseline justify-between">
+<span class="font-headline-xl text-headline-xl text-on-surface tracking-tight">24,812</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed flex items-center">
+<span class="material-symbols-outlined text-body-sm">arrow_upward</span>
+          +8.4%
+        </span>
+</div>
+<div class="mt-space-xs flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span>Cycle: 00:00 - NOW</span>
+<span class="text-on-surface-variant font-mono">1.14 MB/s flow</span>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-surface-container-low/80 backdrop-blur-md p-space-md rounded flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-error/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Verified Threats / Intrusions</span>
+<span class="material-symbols-outlined text-error text-title-sm animate-pulse">security_update_warning</span>
+</div>
+<div class="mt-space-sm flex items-baseline justify-between">
+<span class="font-headline-xl text-headline-xl text-error tracking-tight">14</span>
+<span class="px-2 py-0.5 rounded font-label-sm text-label-sm bg-error-container text-on-error-container font-semibold">
+          3 PENDING REVIEW
+        </span>
+</div>
+<div class="mt-space-xs flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span>Perimeter breach priority</span>
+<span class="text-error font-mono font-bold">DEFCON-3</span>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-surface-container-low/80 backdrop-blur-md p-space-md rounded flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-secondary-container/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Avg Model Confidence</span>
+<span class="material-symbols-outlined text-secondary-fixed text-title-sm">neurology</span>
+</div>
+<div class="mt-space-sm flex items-baseline justify-between">
+<span class="font-headline-xl text-headline-xl text-secondary-fixed tracking-tight">97.2%</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+          NOMINAL
+        </span>
+</div>
+<div class="mt-space-xs flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span>Model: MotionAI v4.2</span>
+<span class="text-on-surface-variant font-mono">14ms latency</span>
+</div>
+</div>
+<!-- Stat 4 -->
+<div class="bg-surface-container-low/80 backdrop-blur-md p-space-md rounded flex flex-col justify-between shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-primary-container/5 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Storage Archive</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-title-sm">hard_drive</span>
+</div>
+<div class="mt-space-sm flex items-baseline justify-between">
+<span class="font-headline-xl text-headline-xl text-on-surface tracking-tight">4.8 <span class="font-headline-md text-headline-md text-outline">/ 12 TB</span></span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim">RETENTION 90D</span>
+</div>
+<div class="mt-space-xs w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary-container h-1.5 rounded-full" style="width: 40%"></div>
+</div>
+</div>
+</div>
+<!-- Search & Filter Toolbar -->
+<div class="bg-surface-container-low p-space-md rounded shadow-sm flex flex-col gap-space-md my-space-xs">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm">
+<!-- Search Input -->
+<div class="md:col-span-5 relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-outline text-title-sm">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container text-on-surface font-label-md text-label-md rounded focus:outline-none focus:bg-surface-container-high placeholder:text-outline/70 transition-all" placeholder="Search by Event ID, license plate, biometric ID, or keyword..." type="text" value="EVT-8942-A"/>
+<span class="absolute right-2.5 top-2 px-1.5 py-0.5 rounded bg-surface-container-highest font-label-sm text-label-sm text-outline">ESC</span>
+</div>
+<!-- Camera Selector Dropdown -->
+<div class="md:col-span-3 relative">
+<select class="w-full px-3 py-2 bg-surface-container text-on-surface font-body-md text-body-md rounded focus:outline-none focus:bg-surface-container-high appearance-none cursor-pointer">
+<option>All Cameras (16 Active)</option>
+<option selected="">CAM 01 - Main Perimeter Gate</option>
+<option>CAM 02 - Server Vault Alpha</option>
+<option>CAM 03 - Logistics Dock West</option>
+<option>CAM 04 - Tactical Helipad North</option>
+<option>CAM 05 - Perimeter Fence South</option>
+<option>CAM 06 - Server Corridor Beta</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-outline pointer-events-none text-body-md">unfold_more</span>
+</div>
+<!-- Time Range Presets Picker -->
+<div class="md:col-span-4 flex items-center justify-between bg-surface-container px-3 py-1.5 rounded">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-outline text-title-sm">calendar_month</span>
+<span class="font-label-md text-label-md text-on-surface truncate">Today: Nov 27, 2026 (00:00 - 23:59 UTC)</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<button class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">1h</button>
+<button class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">6h</button>
+<button class="px-2 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">24h</button>
+<button class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">7D</button>
+</div>
+</div>
+</div>
+<!-- Category Filter Chips & Status/Confidence -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-space-xs bg-surface-container/30 p-2 rounded">
+<!-- Category chips -->
+<div class="flex flex-wrap items-center gap-1.5 font-label-md text-label-md">
+<span class="text-outline text-label-sm uppercase tracking-wider mr-1">Classification:</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-bright transition-all">All Classes</button>
+<button class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-semibold shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md">person</span>
+          Person (16,210)
+        </button>
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-bright transition-all flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md">directions_car</span>
+          Vehicle (7,105)
+        </button>
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface hover:bg-surface-bright transition-all flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md">flight</span>
+          Drone / UAV (942)
+        </button>
+<button class="px-2.5 py-1 rounded bg-error-container text-on-error-container font-semibold hover:bg-error/30 transition-all flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md">warning</span>
+          Anomaly / Breach (14)
+        </button>
+</div>
+<!-- Controls: Confidence slider & Status Filter -->
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-outline">
+<span>Min Conf:</span>
+<span class="text-primary-fixed-dim font-bold">≥ 85%</span>
+<input class="w-20 accent-primary cursor-pointer h-1 bg-surface-container-highest rounded" max="99" min="50" type="range" value="85"/>
+</div>
+<div class="flex items-center gap-1">
+<select class="px-2.5 py-1 bg-surface-container text-on-surface font-label-md text-label-md rounded focus:outline-none cursor-pointer">
+<option>All Statuses</option>
+<option selected="">Flagged / Critical</option>
+<option>Acknowledged</option>
+<option>False Alarm Masked</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Split-View: Detection Events Table (68%) + Live Inspector (32%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md mt-space-md">
+<!-- LEFT SECTION: Detection Event Table (Columns: Check, Event ID, Frame, Class, Node, Timestamp, Confidence, Actions) -->
+<div class="lg:col-span-8 flex flex-col bg-surface-container-low rounded shadow-md overflow-hidden">
+<!-- Table Header Bar -->
+<div class="px-space-md py-space-sm bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-surface">Neural Detection Ledger</span>
+<span class="font-label-sm text-label-sm bg-surface-container-highest text-outline px-2 py-0.5 rounded">Showing 8 of 24,812</span>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline">
+<span class="inline-block w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>AUTO-INGESTING STREAM</span>
+</div>
+</div>
+<!-- Table Body Container -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest/60 text-outline font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm px-space-md w-8">
+<input class="rounded bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</th>
+<th class="py-space-sm px-space-sm">Event ID &amp; State</th>
+<th class="py-space-sm px-space-sm">Frame Preview</th>
+<th class="py-space-sm px-space-sm">Target Class</th>
+<th class="py-space-sm px-space-sm">Optical Node</th>
+<th class="py-space-sm px-space-sm">Timestamp (UTC)</th>
+<th class="py-space-sm px-space-sm">Certainty</th>
+<th class="py-space-sm px-space-md text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-white/5">
+<!-- ROW 1: SELECTED ACTIVE ROW (EVT-8942-A - CRITICAL) -->
+<tr class="bg-surface-container-high/90 hover:bg-surface-bright/80 transition-colors cursor-pointer group" onclick="selectEvent('EVT-8942-A')">
+<td class="py-space-sm px-space-md">
+<input checked="" class="rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-primary flex items-center gap-1">
+                    EVT-8942-A
+                    <span class="material-symbols-outlined text-body-sm text-primary">arrow_forward</span>
+</span>
+<span class="font-label-sm text-label-sm text-error bg-error-container/40 px-1.5 py-0.5 rounded w-max mt-0.5 font-bold uppercase tracking-wider">
+                    CRITICAL
+                  </span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="relative w-20 h-12 rounded overflow-hidden shadow-sm bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Tactical night vision surveillance snapshot of a dark high security perimeter gate with a glowing cyan cyber bounding box around a solitary human figure wearing dark tactical gear next to an access panel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPDwBsGFW-ftvkMsNw2sq0u4QEznz-zLcyPlJDLbCj8pQMheEFHo5UrEpKlGtTP7J_Q5tBJLzAOv8_sl2q-kYTGTbR021f0ZSHSoIAAWeiYJtcqGw8scpEAi-d3eElBHXgaEXgbTlLvPLiW5FbAc7S-8_BhEXOeQn2sztiIegpaSiCk816gIKgHgg8Hpyml84RBzaQAiEpzpjzMfCvULWwkQb5r--r889wUEHNBZQt"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+<!-- Bounding box overlay preview -->
+<div class="absolute inset-1.5 border border-error rounded-sm"></div>
+<span class="absolute bottom-0.5 right-0.5 bg-surface-container-lowest/90 text-error font-label-sm text-label-sm px-1 py-0.2 rounded font-mono">99.4%</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-error text-body-md">person_alert</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface font-semibold">Unscheduled Person</span>
+<span class="font-label-sm text-label-sm text-outline">Target #8492</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface">CAM 01 // Gate</span>
+<span class="font-label-sm text-label-sm text-outline">Perimeter North ROI-1</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-mono">23:44:09:812</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">2m ago</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col gap-1 w-24">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-mono">99.4%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 99.4%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 hover:bg-surface-container-highest rounded text-primary hover:text-white" onclick="toggleForensicModal(true)" title="Open Forensic Inspector">
+<span class="material-symbols-outlined text-title-sm">open_in_new</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface" title="Download Clip Segment">
+<span class="material-symbols-outlined text-title-sm">download</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-error hover:bg-error-container" title="Escalate Alert">
+<span class="material-symbols-outlined text-title-sm">campaign</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 2: EVT-8941-C (Vehicle Delivery) -->
+<tr class="hover:bg-surface-container-high/50 transition-colors cursor-pointer group" onclick="selectEvent('EVT-8941-C')">
+<td class="py-space-sm px-space-md">
+<input class="rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-mono text-on-surface">EVT-8941-C</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed bg-surface-container-high px-1.5 py-0.5 rounded w-max mt-0.5">
+                    VERIFIED
+                  </span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="relative w-20 h-12 rounded overflow-hidden shadow-sm bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Nocturnal security feed of an armored tactical supply transport truck parked at an industrial loading bay ramp with fluorescent overhead lights and glowing green bounding telemetry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhLQTZwWehhcd1HCzPW4DyjHBfVSV3QfLPdZNeJu00Htc_n6WkrvtCX9QkUTF_Ew6cAHvaPzJYFGVO9SEyvDwxEycLaAO64C6PJ73Yk7yfwcmAyXjtf9rMoUKxnZcnv_d7LeeT_MZmf0enXpyJBY0uwD5oZRcYD_EjXXxQvA54Dy8kHCRUm-xJxQ5tdlMwtzg8mdfa4fDDzYMPt_4VAOVO70mWs2LJEOcB-Vo59U0K"/>
+<div class="absolute inset-1 border border-secondary-container rounded-sm"></div>
+<span class="absolute bottom-0.5 right-0.5 bg-surface-container-lowest/90 text-secondary-fixed font-label-sm text-label-sm px-1 py-0.2 rounded font-mono">98.1%</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary-fixed text-body-md">local_shipping</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface font-semibold">Vehicle / Logistics</span>
+<span class="font-label-sm text-label-sm text-outline">Plate: TX-9021-SEC</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface">CAM 03 // Dock West</span>
+<span class="font-label-sm text-label-sm text-outline">Bay 04 Loading Zone</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-mono">23:38:14:029</span>
+<span class="font-label-sm text-label-sm text-outline">8m ago</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col gap-1 w-24">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-mono">98.1%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full rounded-full" style="width: 98%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface" title="Inspect">
+<span class="material-symbols-outlined text-title-sm">open_in_new</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">download</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 3: EVT-8940-B (Aerial Drone Intrusion) -->
+<tr class="hover:bg-surface-container-high/50 transition-colors cursor-pointer group" onclick="selectEvent('EVT-8940-B')">
+<td class="py-space-sm px-space-md">
+<input class="rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-mono text-on-surface">EVT-8940-B</span>
+<span class="font-label-sm text-label-sm text-error bg-error-container/40 px-1.5 py-0.5 rounded w-max mt-0.5 uppercase font-bold">
+                    WARNING
+                  </span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="relative w-20 h-12 rounded overflow-hidden shadow-sm bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Night sky infrared surveillance view of an unauthorized quadcopter drone hovering near rooftop radar domes with digital targeting reticles in electric cyan and red warning brackets." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDshlDWZiF4jYhqjsSE8nwp48dQ0W7S-so6OfgfMZkI_KPznCKxWnlglY_PFGTf5KfUQj0TYH23gmU3uwtH_6T6VzpmR1C0kVEJvzrGTwLExoNYCU5BoYnFzqp4xE9Shmr8qqc3doJUGRGZUCa3q3Lk-_frDBRkr5FPYlO36b6rAWtg_DvVRy9J0JKZKGy76-b9Pt_l6tmyA4cuP614CZcfA01305lGjHfbp8sWHIK8"/>
+<div class="absolute inset-2 border border-primary-container rounded-sm"></div>
+<span class="absolute bottom-0.5 right-0.5 bg-surface-container-lowest/90 text-primary font-label-sm text-label-sm px-1 py-0.2 rounded font-mono">94.8%</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-body-md">flight</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface font-semibold">Aerial Drone / UAV</span>
+<span class="font-label-sm text-label-sm text-outline">Alt: 42m // Spd: 11 m/s</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface">CAM 04 // Helipad</span>
+<span class="font-label-sm text-label-sm text-outline">Airspace Grid C3</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-mono">23:22:50:664</span>
+<span class="font-label-sm text-label-sm text-outline">23m ago</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col gap-1 w-24">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-mono">94.8%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 94.8%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">open_in_new</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">download</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 4: EVT-8939-A (Biometric Scan Corridor) -->
+<tr class="hover:bg-surface-container-high/50 transition-colors cursor-pointer group" onclick="selectEvent('EVT-8939-A')">
+<td class="py-space-sm px-space-md">
+<input class="rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-mono text-on-surface">EVT-8939-A</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed bg-surface-container-high px-1.5 py-0.5 rounded w-max mt-0.5">
+                    VERIFIED
+                  </span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="relative w-20 h-12 rounded overflow-hidden shadow-sm bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="High-tech subterranean server room hallway with neon blue LED server racks and a badge-holding technician walking calmly under camera surveillance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8J4eIegVMuSTBovGDnOAH9IsujE6EOBRBHTTfY6Ysw_SwHId1LJYfAidJLPscM-nw9Ot3RIMR6GmiQZGsr7k3vCmFbnE42Z9KSTaN_kMLvZVBrLV6PAwGri-Kk6VIcZQbg0XjM8eIVkZmIoLAm3G4AF9LUFopxsrZQqQVrG5Q21Julc03OX4ltqvq1yCc6Iep-NJe1EAp9JaLShpFcHYB1J-hZJtTmwTqACwPXuD9"/>
+<div class="absolute inset-1 border border-secondary-container rounded-sm"></div>
+<span class="absolute bottom-0.5 right-0.5 bg-surface-container-lowest/90 text-secondary-fixed font-label-sm text-label-sm px-1 py-0.2 rounded font-mono">99.7%</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary-fixed text-body-md">badge</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface font-semibold">Authorized Staff</span>
+<span class="font-label-sm text-label-sm text-outline">M. Chen (SecOps)</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface">CAM 02 // Vault</span>
+<span class="font-label-sm text-label-sm text-outline">Vault Server Corridor Alpha</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-mono">23:14:02:400</span>
+<span class="font-label-sm text-label-sm text-outline">32m ago</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col gap-1 w-24">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-mono">99.7%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full rounded-full" style="width: 99.7%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">open_in_new</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">download</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 5: EVT-8938-D (Wildlife / False Alarm) -->
+<tr class="hover:bg-surface-container-high/50 transition-colors cursor-pointer group" onclick="selectEvent('EVT-8938-D')">
+<td class="py-space-sm px-space-md">
+<input class="rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-mono text-outline">EVT-8938-D</span>
+<span class="font-label-sm text-label-sm text-outline bg-surface-container-highest px-1.5 py-0.5 rounded w-max mt-0.5">
+                    MASKED
+                  </span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="relative w-20 h-12 rounded overflow-hidden shadow-sm bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Monochrome thermal camera feed of a small animal scampering along an outdoor security perimeter fence border line with faint infrared heat signature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGv-m5t5SBjK2DUArRqN6yBu3iAisQodasaHF_nFllee2W81wnQxUW8l__G6qUB_2bi1t_l9XE4uupV6hly9r83dBtLdr-F0dN5HNo04B7UmziFY_uy0JOTf3BFAB1eVcMo2sBATZJpTVNkJbZKVxClqxSjkqbpqGzZKVB5FAeFAONd5nURf-ZuMAc9VP7rjCz_H2WAAuRfaYeAgQsfkt-5G4QMwkemTkonsHDgqJM"/>
+<div class="absolute inset-2 border border-outline rounded-sm"></div>
+<span class="absolute bottom-0.5 right-0.5 bg-surface-container-lowest/90 text-outline font-label-sm text-label-sm px-1 py-0.2 rounded font-mono">88.2%</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-body-md">pets</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface-variant font-semibold">Fauna / Wildlife</span>
+<span class="font-label-sm text-label-sm text-outline">Auto-Classified Non-Threat</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface">CAM 05 // Fence South</span>
+<span class="font-label-sm text-label-sm text-outline">Outer Perimeter Zone 9</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-outline font-mono">22:58:11:109</span>
+<span class="font-label-sm text-label-sm text-outline">48m ago</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col gap-1 w-24">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-outline font-mono">88.2%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="bg-outline h-full rounded-full" style="width: 88.2%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">open_in_new</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">download</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 6: EVT-8937-A (Perimeter Breach Acknowledged) -->
+<tr class="hover:bg-surface-container-high/50 transition-colors cursor-pointer group" onclick="selectEvent('EVT-8937-A')">
+<td class="py-space-sm px-space-md">
+<input class="rounded bg-surface-container-highest accent-primary" type="checkbox"/>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-mono text-on-surface">EVT-8937-A</span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim bg-surface-container-high px-1.5 py-0.5 rounded w-max mt-0.5">
+                    ACKNOWLEDGED
+                  </span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="relative w-20 h-12 rounded overflow-hidden shadow-sm bg-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Surveillance view of a high security exterior fence with emergency floodlights casting long sharp shadows across concrete ground." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX0qBuzAZKPZPY37KdaVgS_8w0-LlGXivquFiUGBbXlkcVU4S1M_r5TA_ErS486T9W_PR3Nia2Sp6DXJeJNavy6Dy20cToNu0Kc8Ig1cohlPipbFezmdFun57w6B4yKXgIehJWFUEGwNDFHrm3hsIQQgVLMh5f5ns83Moxj9RJyG1fvhbreo_rKgT_VFujWYe-NV_TOtcksCCkjtdqBihoKTFbu25ElyKy16_n2F73"/>
+<div class="absolute inset-1 border border-primary-container rounded-sm"></div>
+<span class="absolute bottom-0.5 right-0.5 bg-surface-container-lowest/90 text-primary-container font-label-sm text-label-sm px-1 py-0.2 rounded font-mono">96.3%</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-body-md">sensor_door</span>
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface font-semibold">Fence Line Vibration</span>
+<span class="font-label-sm text-label-sm text-outline">Dispatched Unit 2</span>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-title-sm text-body-md text-on-surface">CAM 05 // Fence South</span>
+<span class="font-label-sm text-label-sm text-outline">Sensor Barrier #12</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-mono">22:41:30:199</span>
+<span class="font-label-sm text-label-sm text-outline">1h 05m ago</span>
+</div>
+</td>
+<td class="py-space-sm px-space-sm">
+<div class="flex flex-col gap-1 w-24">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface font-mono">96.3%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 96.3%"></div>
+</div>
+</div>
+</td>
+<td class="py-space-sm px-space-md text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">open_in_new</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">download</span>
+</button>
+<button class="p-1 hover:bg-surface-container-highest rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Ledger Summary Footer -->
+<div class="p-space-sm bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-outline">
+<span>Rows per page:</span>
+<select class="bg-surface-container-high text-on-surface px-2 py-0.5 rounded cursor-pointer">
+<option>8</option>
+<option>25</option>
+<option>50</option>
+<option>100</option>
+</select>
+<span class="ml-space-sm">1-8 of 24,812 detected events</span>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm">
+<button class="px-2 py-1 rounded bg-surface-container-highest text-outline hover:text-on-surface disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined text-body-sm">first_page</span>
+</button>
+<button class="px-2 py-1 rounded bg-surface-container-highest text-outline hover:text-on-surface disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined text-body-sm">chevron_left</span>
+</button>
+<button class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-bold">1</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">2</button>
+<button class="px-2.5 py-1 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">3</button>
+<span class="px-1 text-outline">...</span>
+<button class="px-2.5 py-1 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">3,101</button>
+<button class="px-2 py-1 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">
+<span class="material-symbols-outlined text-body-sm">chevron_right</span>
+</button>
+<button class="px-2 py-1 rounded bg-surface-container-highest text-on-surface hover:bg-surface-bright">
+<span class="material-symbols-outlined text-body-sm">last_page</span>
+</button>
+</div>
+</div>
+</div>
+<!-- RIGHT SECTION: Live Snapshot Preview & Telemetry Inspector (32%) -->
+<div class="lg:col-span-4 flex flex-col gap-space-sm bg-surface-container-low p-space-md rounded shadow-md relative">
+<!-- Panel Header -->
+<div class="flex items-center justify-between pb-space-xs border-b border-white/5">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Telemetry Inspector</span>
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-primary font-bold">EVT-8942-A</span>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-bold uppercase">
+              HIGH PRIORITY
+            </span>
+</div>
+</div>
+<button class="p-1.5 rounded bg-surface-container hover:bg-surface-container-high text-primary hover:text-white transition-colors" onclick="toggleForensicModal(true)" title="Expand to Forensic Lab">
+<span class="material-symbols-outlined text-title-sm">fullscreen</span>
+</button>
+</div>
+<!-- High-Resolution Surveillance Snapshot HUD with AI Reticles & Bounding Boxes -->
+<div class="relative w-full aspect-video rounded overflow-hidden bg-black shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Tactical night vision surveillance snapshot of a dark high security perimeter gate with a glowing cyan cyber bounding box around a solitary human figure wearing dark tactical gear next to an access panel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJtqzNv-F15Sus_k1BlBEetjLR5C1EYiYi21ehBBrSU4M9BIiKT9VcBgJak4L3AML5uS4fZsR6HbT-aUH4U3eKQDBQJ29AG2up9bcPffjQO9770oQ-lPoQFasis7DxTIL4nY_4cXZU_QKrvM_QznYGk4khM_f5zgOuzy7ptT2GY8yLYkV7BWRuX-5IN_C7pLG2bQC7ZiphNgAXvp6EPyV2HjZBZdtwKYOBgj7dIAe1"/>
+<!-- Tactical HUD Overlay Over Live Snapshot -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-surface-container-lowest/40 pointer-events-none"></div>
+<!-- Top Telemetry Metadata In-Feed -->
+<div class="absolute top-2 left-2 right-2 flex items-center justify-between text-white font-label-sm text-label-sm pointer-events-none">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-0.5 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span>
+<span class="text-error font-bold">REC // CAM 01 [SEC-4A]</span>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-md px-2 py-0.5 rounded text-outline font-mono">
+            60.0 FPS / 4K UHD
+          </div>
+</div>
+<!-- Animated AI Bounding Box Reticle -->
+<div class="absolute left-[38%] top-[20%] w-[32%] h-[65%] border-2 border-primary-container rounded shadow-[0_0_15px_rgba(0,210,255,0.4)] pointer-events-none">
+<!-- Corner brackets -->
+<div class="absolute -top-1 -left-1 w-2.5 h-2.5 border-t-2 border-l-2 border-white"></div>
+<div class="absolute -top-1 -right-1 w-2.5 h-2.5 border-t-2 border-r-2 border-white"></div>
+<div class="absolute -bottom-1 -left-1 w-2.5 h-2.5 border-b-2 border-l-2 border-white"></div>
+<div class="absolute -bottom-1 -right-1 w-2.5 h-2.5 border-b-2 border-r-2 border-white"></div>
+<!-- Crosshair center -->
+<div class="absolute inset-0 flex items-center justify-center opacity-40">
+<div class="w-3 h-0.5 bg-primary-container"></div>
+<div class="h-3 w-0.5 bg-primary-container absolute"></div>
+</div>
+<!-- Target Floating Tag -->
+<div class="absolute -top-6 left-0 bg-primary-container text-on-primary-container px-1.5 py-0.5 rounded font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-md">
+<span>PERSON #8492</span>
+<span class="bg-black/40 text-primary-fixed px-1 rounded">99.4%</span>
+<span class="text-on-primary font-mono text-[8px]">1.4 m/s</span>
+</div>
+<!-- Bottom micro telemetry -->
+<div class="absolute -bottom-5 right-0 bg-surface-container-lowest/90 text-secondary-fixed font-label-sm text-[8px] px-1 rounded font-mono">
+            CONF: 0.994 | POS: (420, 184)
+          </div>
+</div>
+<!-- Timeline / Jog Bar Scrub Simulation -->
+<div class="absolute bottom-2 left-2 right-2 bg-surface-container-lowest/90 backdrop-blur-md p-1.5 rounded flex flex-col gap-1">
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm font-mono">
+<span class="text-primary-container">00:04.22</span>
+<span class="text-white">EVENT BUFFER 10.0s</span>
+<span>00:10.00</span>
+</div>
+<!-- Scrub track with detection event marker -->
+<div class="relative w-full h-1.5 bg-surface-container-highest rounded cursor-pointer">
+<div class="bg-primary-container h-full rounded w-[42%]"></div>
+<!-- Incident Marker -->
+<div class="absolute left-[42%] -top-1 w-2 h-3.5 bg-error rounded-sm shadow-[0_0_8px_#ffb4ab]"></div>
+</div>
+</div>
+</div>
+<!-- Playback Controls -->
+<div class="flex items-center justify-between bg-surface-container px-space-sm py-1.5 rounded">
+<div class="flex items-center gap-1">
+<button class="p-1 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">skip_previous</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">replay_5</span>
+</button>
+<button class="p-1.5 rounded bg-primary-container text-on-primary-container hover:bg-surface-tint">
+<span class="material-symbols-outlined text-title-sm">play_arrow</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">forward_5</span>
+</button>
+<button class="p-1 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">skip_next</span>
+</button>
+</div>
+<div class="flex items-center gap-2 font-label-sm text-label-sm">
+<span class="text-outline">SPEED:</span>
+<button class="px-1.5 py-0.5 rounded bg-surface-container-high text-primary-fixed font-mono">1.0x</button>
+<button class="p-1 rounded text-outline hover:text-on-surface">
+<span class="material-symbols-outlined text-title-sm">volume_up</span>
+</button>
+</div>
+</div>
+<!-- Telemetry Metadata Grid (Extensive forensic inspection parameters) -->
+<div class="flex flex-col gap-1.5 bg-surface-container/50 p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-1">Inference &amp; Sensor Telemetry</span>
+<div class="grid grid-cols-2 gap-2 font-label-sm text-label-sm">
+<div class="flex flex-col bg-surface-container-low p-1.5 rounded">
+<span class="text-outline">OPTICAL SENSOR</span>
+<span class="text-on-surface font-semibold font-mono">CAM 01 // Starvis II 4K</span>
+</div>
+<div class="flex flex-col bg-surface-container-low p-1.5 rounded">
+<span class="text-outline">AI INFERENCE MODEL</span>
+<span class="text-primary-fixed-dim font-semibold font-mono">MotionAI Vision v4.2</span>
+</div>
+<div class="flex flex-col bg-surface-container-low p-1.5 rounded">
+<span class="text-outline">BOUNDING RECT</span>
+<span class="text-on-surface font-mono">[X:420 Y:184 W:110 H:240]</span>
+</div>
+<div class="flex flex-col bg-surface-container-low p-1.5 rounded">
+<span class="text-outline">ESTIMATED VELOCITY</span>
+<span class="text-secondary-fixed font-mono">1.4 m/s (NE Heading 42°)</span>
+</div>
+<div class="flex flex-col bg-surface-container-low p-1.5 rounded">
+<span class="text-outline">BIOMETRIC ASSET MATCH</span>
+<span class="text-error font-semibold font-mono">Unrecognized Intruder</span>
+</div>
+<div class="flex flex-col bg-surface-container-low p-1.5 rounded">
+<span class="text-outline">CERTAINTY / THRESHOLD</span>
+<span class="text-secondary-fixed font-mono">99.4% (Threshold: 85%)</span>
+</div>
+</div>
+<!-- Heat signature / Optical spectrum meter -->
+<div class="mt-space-xs flex flex-col gap-1">
+<div class="flex justify-between font-label-sm text-label-sm text-outline">
+<span>Thermal Contrast Ratio</span>
+<span class="text-on-surface font-mono">ΔT +4.8°C</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-primary via-secondary-container to-error h-full rounded-full" style="width: 78%"></div>
+</div>
+</div>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex flex-col gap-space-xs mt-auto">
+<button class="w-full flex items-center justify-center gap-space-xs py-2 bg-primary-container text-on-primary-container font-headline-md text-body-md rounded shadow hover:bg-surface-tint transition-all font-semibold" onclick="toggleForensicModal(true)">
+<span class="material-symbols-outlined text-title-sm">csv</span>
+<span>Open Full Forensic Modal</span>
+</button>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="flex items-center justify-center gap-1 py-1.5 bg-surface-container hover:bg-surface-container-high text-on-surface font-headline-md text-label-md rounded transition-all">
+<span class="material-symbols-outlined text-body-md text-primary">folder_zip</span>
+<span>Evidence Packet</span>
+</button>
+<button class="flex items-center justify-center gap-1 py-1.5 bg-surface-container hover:bg-surface-container-high text-outline hover:text-error font-headline-md text-label-md rounded transition-all">
+<span class="material-symbols-outlined text-body-md">thumb_down</span>
+<span>False Positive</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- FORENSIC INTERACTIVE DETAILS MODAL (Pop-up Forensics Canvas) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-xl p-space-md hidden transition-opacity duration-200" id="forensicModal">
+<div class="bg-surface-container-low border-0 rounded-xl shadow-2xl w-full max-w-5xl max-h-[942px] flex flex-col overflow-hidden relative">
+<!-- Top Neon Decorative Accent Bar -->
+<div class="h-1 w-full bg-gradient-to-r from-primary-container via-secondary-container to-error"></div>
+<!-- Modal Header -->
+<div class="px-space-lg py-space-md bg-surface-container flex items-center justify-between border-b border-white/5">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-headline-md animate-pulse">security_update_warning</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Forensic Incident Dossier</span>
+<span class="font-label-md text-label-md bg-surface-container-highest px-2 py-0.5 rounded text-primary font-mono font-bold">EVT-8942-A</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-bold uppercase">CRITICAL INTRUSION</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline font-mono">TIMESTAMP: 2026-11-27T23:44:09.812Z // NODE: CAM-01-PERIMETER-NORTH</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-surface-container-high hover:bg-surface-bright text-outline hover:text-white transition-all" onclick="toggleForensicModal(false)">
+<span class="material-symbols-outlined text-title-sm">close</span>
+</button>
+</div>
+<!-- Modal Navigation Tabs -->
+<div class="flex items-center gap-space-md px-space-lg bg-surface-container-lowest/80 font-label-md text-label-md border-b border-white/5">
+<button class="py-2.5 border-b-2 border-primary-container text-primary font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-body-md">videocam</span>
+          Video Evidence &amp; Bounding Boxes
+        </button>
+<button class="py-2.5 text-outline hover:text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-body-md">neurology</span>
+          Neural Inference Telemetry (YOLOv11-Ops)
+        </button>
+<button class="py-2.5 text-outline hover:text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-body-md">history</span>
+          Audit Ledger &amp; Chain of Custody
+        </button>
+</div>
+<!-- Modal Scrollable Content -->
+<div class="p-space-lg overflow-y-auto flex flex-col gap-space-lg">
+<!-- Expanded High-Res Optical Frame with Multi-Object Bounding -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<div class="lg:col-span-8 flex flex-col gap-space-xs">
+<div class="relative w-full aspect-video rounded overflow-hidden bg-black shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Tactical night vision surveillance snapshot of a dark high security perimeter gate with a glowing cyan cyber bounding box around a solitary human figure wearing dark tactical gear next to an access panel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcammyJ0ARVBs-gX8PRQkLy36-HwDSdNonlrJvUujh8IuALyVYHFzdTcbUCB2EyxaSqfKsSl1MlruGbd-N6GBHR5jvxuEv1Skmn2qyOxrCC9WkPS_cmmDtaW_6iPu4sD-nBCnSAHhjyk7JzOfCe_OwJeZzmzM04rgYptWeslToxyigz6fHfZG_UYf6ISngTCUcD2La2KYkSrElHTIFDpnZPLSIKSRziPMLTBVh6agB"/>
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+<!-- Zone Boundary Polygon ROI (Perimeter Gate ROI) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" preserveaspectratio="none" viewbox="0 0 100 100">
+<polygon fill="rgba(0, 210, 255, 0.08)" points="15,20 85,15 90,85 10,80" stroke="#00d2ff" stroke-dasharray="2,2" stroke-width="0.5"></polygon>
+<text fill="#00d2ff" font-family="JetBrains Mono" font-size="3" font-weight="bold" x="18" y="24">RESTRICTED ZONE: PERIMETER_ROI_ALPHA</text>
+</svg>
+<!-- Multi-Object Bounding Boxes -->
+<!-- Target 1: Intruder -->
+<div class="absolute left-[38%] top-[20%] w-[28%] h-[68%] border-2 border-error rounded shadow-[0_0_20px_rgba(255,59,92,0.6)]">
+<div class="absolute -top-7 left-0 bg-error text-on-error font-label-sm text-label-sm px-2 py-0.5 rounded font-bold uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-body-sm">warning</span>
+                  INTRUDER_01 [CONF: 99.4%]
+                </div>
+<div class="absolute bottom-1 left-1 bg-black/80 font-mono text-white text-[9px] px-1 rounded">
+                  POS: (420, 184) // VEL: 1.4 m/s
+                </div>
+</div>
+<!-- Target 2: Access Panel Tamper Risk -->
+<div class="absolute left-[68%] top-[40%] w-[16%] h-[26%] border border-primary-container rounded">
+<div class="absolute -top-6 left-0 bg-primary-container text-on-primary-container font-label-sm text-label-sm px-1.5 py-0.5 rounded font-bold">
+                  OBJECT: ACCESS_TERMINAL
+                </div>
+</div>
+<!-- Tactical Optical Reticle in lower corner -->
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 px-space-sm py-1 rounded font-mono text-outline font-label-sm text-label-sm">
+                LAT: 37°48'14.2"N | LON: 122°24'02.9"W | AZIMUTH: 042°
+              </div>
+</div>
+<!-- Optical Video Controller -->
+<div class="flex items-center justify-between bg-surface-container p-2 rounded">
+<div class="flex items-center gap-2">
+<button class="p-1 rounded bg-surface-container-high text-primary"><span class="material-symbols-outlined text-body-md">play_arrow</span></button>
+<span class="font-mono font-label-sm text-label-sm text-on-surface">FRAME 0482 / 1200</span>
+</div>
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-outline">
+<span>ZOOM: 100%</span>
+<button class="px-2 py-0.5 bg-surface-container-high text-on-surface rounded">ENHANCE RETICLE</button>
+<button class="px-2 py-0.5 bg-surface-container-high text-on-surface rounded">THERMAL INVERT</button>
+</div>
+</div>
+</div>
+<!-- Forensic Diagnostic Panels -->
+<div class="lg:col-span-4 flex flex-col gap-space-sm">
+<!-- Event Timeline Pipeline -->
+<div class="bg-surface-container p-space-sm rounded">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider mb-2 block">Tactical Event Execution Pipeline</span>
+<div class="flex flex-col gap-2 relative pl-4 border-l border-white/10 font-label-sm text-label-sm">
+<div class="relative flex flex-col">
+<span class="w-2 h-2 rounded-full bg-secondary-container absolute -left-[21px] top-1"></span>
+<span class="text-on-surface font-semibold">Motion Sensor Triggered</span>
+<span class="text-outline font-mono">23:44:09:104 UTC (PIR Threshold &gt; 92%)</span>
+</div>
+<div class="relative flex flex-col">
+<span class="w-2 h-2 rounded-full bg-secondary-container absolute -left-[21px] top-1"></span>
+<span class="text-on-surface font-semibold">Frame Buffer Ingested</span>
+<span class="text-outline font-mono">23:44:09:210 UTC (CAM 01 RTSP Stream)</span>
+</div>
+<div class="relative flex flex-col">
+<span class="w-2 h-2 rounded-full bg-primary absolute -left-[21px] top-1"></span>
+<span class="text-primary font-semibold">Neural Inference Classify</span>
+<span class="text-outline font-mono">23:44:09:352 UTC (Person 99.4%, Terminal 92.1%)</span>
+</div>
+<div class="relative flex flex-col">
+<span class="w-2 h-2 rounded-full bg-error absolute -left-[21px] top-1"></span>
+<span class="text-error font-semibold">Rule Evaluated: DEFCON BREACH</span>
+<span class="text-outline font-mono">23:44:09:410 UTC (Zone Perimeter North ROI)</span>
+</div>
+<div class="relative flex flex-col">
+<span class="w-2 h-2 rounded-full bg-primary-container absolute -left-[21px] top-1"></span>
+<span class="text-on-surface font-semibold">Incident Dispatched to SecOps Lead</span>
+<span class="text-outline font-mono">23:44:09:812 UTC (Elena Rostova Assigned)</span>
+</div>
+</div>
+</div>
+<!-- Operator Verification & Notes Input -->
+<div class="bg-surface-container p-space-sm rounded flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Operator Action &amp; Forensic Log</span>
+<label class="font-label-sm text-label-sm text-on-surface-variant">Security Operator Notes:</label>
+<textarea class="w-full bg-surface-container-lowest p-2 rounded text-on-surface font-body-sm text-body-sm focus:outline-none placeholder:text-outline" placeholder="Enter dispatch notes, security escalation verification, or biometric override rationale..." rows="3">Verified unauthorized personnel approaching Gate 01 access terminal. Perimeter patrol unit Charlie deployed. Lockdown protocol initiated.</textarea>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-outline font-mono">OPERATOR: E. ROSTOVA [ID #8492]</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed">STATUS: VERIFIED_THREAT</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-space-lg py-space-sm bg-surface-container flex items-center justify-between border-t border-white/5">
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs bg-surface-container-high hover:bg-surface-bright text-on-surface font-headline-md text-label-md rounded flex items-center gap-1 transition-all">
+<span class="material-symbols-outlined text-body-md text-outline">print</span>
+<span>Print Forensic Audit</span>
+</button>
+<button class="px-space-md py-space-xs bg-surface-container-high hover:bg-surface-bright text-on-surface font-headline-md text-label-md rounded flex items-center gap-1 transition-all">
+<span class="material-symbols-outlined text-body-md text-primary">download</span>
+<span>Download High-Res Clip (.MP4 4K)</span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs bg-surface-container-high hover:bg-surface-bright text-outline hover:text-white font-headline-md text-label-md rounded transition-all" onclick="toggleForensicModal(false)">
+            Dismiss
+          </button>
+<button class="px-space-lg py-space-xs bg-error hover:bg-error-container text-on-error font-headline-md text-label-md rounded font-bold shadow-lg transition-all flex items-center gap-1.5" onclick="acknowledgeThreat()">
+<span class="material-symbols-outlined text-body-md">lock</span>
+<span>Dispatch Tactical Unit &amp; Lock Zone</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline JavaScript for Micro-Interactions -->
+<script>
+  function toggleForensicModal(show) {
+    const modal = document.getElementById('forensicModal');
+    if (modal) {
+      if (show) {
+        modal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      } else {
+        modal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+      }
+    }
+  }
+
+  function selectEvent(eventId) {
+    console.log("Selected Event ID for Telemetry Inspection:", eventId);
+  }
+
+  function acknowledgeThreat() {
+    alert("DEFCON Protocol Triggered: Tactical Unit Charlie dispatched to Perimeter Gate Alpha. Zone locked down.");
+    toggleForensicModal(false);
+  }
+
+  // Keyboard shortcut ESC to close modal
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      toggleForensicModal(false);
+    }
+  });
+</script></main></div></body></html>

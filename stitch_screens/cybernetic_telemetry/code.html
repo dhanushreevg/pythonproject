@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cybernetic Telemetry | MotionAI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  </head>
+  <body class="telemetry-page">
+    <aside class="telemetry-sidebar">
+      <a class="telemetry-brand" href="/dashboard" aria-label="MotionAI dashboard">
+        <span class="material-symbols-outlined">radar</span>
+        <span><strong>MotionAI</strong><small>LOCAL DEMO PLATFORM</small></span>
+      </a>
+      <p class="telemetry-nav-label">OPERATIONAL SURVEILLANCE</p>
+      <nav aria-label="Main navigation">
+        <a href="/dashboard"><span class="material-symbols-outlined">dashboard</span>Dashboard</a>
+        <a href="/live"><span class="material-symbols-outlined">videocam</span>Live Monitoring</a>
+        <a href="/configuration"><span class="material-symbols-outlined">tune</span>Object Detection</a>
+        <a href="/history"><span class="material-symbols-outlined">manage_search</span>Detection History</a>
+        <a href="/analytics"><span class="material-symbols-outlined">monitoring</span>Analytics</a>
+        <a href="/configuration"><span class="material-symbols-outlined">settings_input_component</span>Camera Settings</a>
+        <a href="/telemetry" aria-current="page"><span class="material-symbols-outlined">memory</span>Cybernetic Telemetry</a>
+      </nav>
+      <div class="telemetry-sidebar-note">
+        <span class="telemetry-status-dot"></span>
+        <span>LOOPBACK APPLICATION<br><small>NO EXTERNAL NODES</small></span>
+      </div>
+    </aside>
+
+    <div class="telemetry-shell">
+      <header class="telemetry-topbar">
+        <div><small>LOCAL MOTIONAI INSTANCE / SYSTEM OBSERVABILITY</small><strong>Cybernetic Telemetry</strong></div>
+        <div class="telemetry-topbar-right">
+          <span id="telemetry-clock" class="telemetry-clock" aria-live="off">--:--:-- UTC</span>
+          <span id="telemetry-connection" class="telemetry-badge" data-state="loading">CHECKING API</span>
+        </div>
+      </header>
+
+      <main class="telemetry-main">
+        <section class="telemetry-heading">
+          <div>
+            <p class="telemetry-eyebrow">SYSTEMS / TELEMETRY / LOCAL HOST</p>
+            <h1>Cybernetic Telemetry</h1>
+            <p class="telemetry-subtitle">Live health and resource readings for this local Flask demonstration. No AI inference service or external camera network is connected.</p>
+          </div>
+          <button id="telemetry-refresh" class="telemetry-primary-button" type="button">
+            <span class="material-symbols-outlined">refresh</span>Refresh telemetry
+          </button>
+        </section>
+
+        <p id="telemetry-notice" class="telemetry-notice" role="status">Loading local system telemetry…</p>
+
+        <section class="telemetry-cards" aria-label="System status cards">
+          <article class="telemetry-card">
+            <div class="telemetry-card-label"><span class="material-symbols-outlined">health_and_safety</span>APPLICATION HEALTH</div>
+            <strong id="telemetry-app-status">—</strong>
+            <small id="telemetry-app-uptime">Uptime pending</small>
+          </article>
+          <article class="telemetry-card">
+            <div class="telemetry-card-label"><span class="material-symbols-outlined">api</span>API CONNECTION</div>
+            <strong id="telemetry-api-status">—</strong>
+            <small id="telemetry-api-latency">Response time pending</small>
+          </article>
+          <article class="telemetry-card">
+            <div class="telemetry-card-label"><span class="material-symbols-outlined">database</span>SQLITE STORE</div>
+            <strong id="telemetry-db-status">—</strong>
+            <small id="telemetry-db-records">Record counts pending</small>
+          </article>
+          <article class="telemetry-card">
+            <div class="telemetry-card-label"><span class="material-symbols-outlined">memory</span>SYSTEM LOAD · 1 MIN</div>
+            <strong id="telemetry-cpu-load">—</strong>
+            <small id="telemetry-cpu-count">CPU availability pending</small>
+          </article>
+          <article class="telemetry-card">
+            <div class="telemetry-card-label"><span class="material-symbols-outlined">developer_board</span>PROCESS MEMORY</div>
+            <strong id="telemetry-memory">—</strong>
+            <small>Resident memory for this Flask process</small>
+          </article>
+        </section>
+
+        <section class="telemetry-columns">
+          <article class="telemetry-panel">
+            <div class="telemetry-panel-heading">
+              <div><p class="telemetry-eyebrow">RUNTIME</p><h2>Application status</h2></div>
+              <span class="telemetry-status-dot"></span>
+            </div>
+            <dl class="telemetry-details">
+              <div><dt>Service</dt><dd id="telemetry-service">MotionAI Flask</dd></div>
+              <div><dt>Python runtime</dt><dd id="telemetry-python">—</dd></div>
+              <div><dt>Database engine</dt><dd id="telemetry-engine">—</dd></div>
+              <div><dt>Motion camera sessions</dt><dd id="telemetry-camera">Not connected</dd></div>
+              <div><dt>Last API update</dt><dd id="telemetry-updated">—</dd></div>
+            </dl>
+            <p class="telemetry-privacy-note">Resource figures are read from this host when supported. Camera tiles elsewhere remain illustrative unless you explicitly start a browser camera session.</p>
+          </article>
+
+          <article class="telemetry-panel telemetry-event-panel">
+            <div class="telemetry-panel-heading">
+              <div><p class="telemetry-eyebrow">PERSISTENT SQLITE LOG</p><h2>Telemetry event history</h2></div>
+              <span id="telemetry-event-count" class="telemetry-badge" data-state="ready">0 EVENTS</span>
+            </div>
+            <div class="telemetry-table-wrap">
+              <table class="telemetry-table">
+                <thead><tr><th>TIME (UTC)</th><th>LEVEL</th><th>EVENT</th><th>SOURCE</th></tr></thead>
+                <tbody id="telemetry-events">
+                  <tr><td colspan="4" class="telemetry-empty">Loading telemetry records…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

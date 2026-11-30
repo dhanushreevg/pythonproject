@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading">
+  <div><p class="eyebrow">MONITORING / USER CONTROLLED</p><h1>Live monitoring</h1><p class="page-description">Choose a simulated demo or explicitly enable your browser camera. No video is stored.</p></div>
+  <span class="demo-chip">MOTION DIFFERENCE · NO OBJECT AI</span>
+</section>
+<section class="monitor-layout">
+  <article class="panel monitor-panel">
+    <div class="panel-heading"><div><p class="eyebrow">MONITOR SOURCE</p><h2>Motion monitor</h2></div><span id="live-state" class="state-chip">STOPPED</span></div>
+    <div class="source-options" role="group" aria-label="Choose monitoring source">
+      <button id="mode-demo" class="source-option is-selected" type="button" aria-pressed="true"><strong>Demo mode</strong><small>Simulated events · no camera access</small></button>
+      <button id="mode-camera" class="source-option" type="button" aria-pressed="false"><strong>Browser camera</strong><small>Permission requested only when started</small></button>
+    </div>
+    <div id="demo-stage" class="monitor-stage">
+      <div class="stage-orbit" aria-hidden="true"><span></span><i></i></div>
+      <span class="stage-kicker">DEMO SIMULATION</span><strong id="motion-state">Waiting to start</strong>
+      <small>Simulated activity is labeled and stored separately from camera detections.</small>
+    </div>
+    <div id="camera-stage" class="camera-stage" hidden>
+      <video id="camera-preview" autoplay muted playsinline aria-label="Browser camera preview"></video>
+      <canvas id="frame-canvas" hidden></canvas>
+      <div id="camera-placeholder" class="camera-placeholder"><strong>Camera is off</strong><span>Start camera to request browser permission.</span></div>
+    </div>
+    <p id="camera-message" class="inline-message" role="status">Demo mode is ready. This does not access a camera.</p>
+    <div class="button-row">
+      <button id="start-demo" class="button button-primary" type="button">Start demo</button>
+      <button id="start-camera" class="button button-secondary" type="button" hidden>Start camera</button>
+      <button id="stop-monitoring" class="button button-danger" type="button" disabled>Stop monitoring</button>
+    </div>
+  </article>
+  <aside class="panel monitor-info">
+    <p class="eyebrow">HOW THIS WORKS</p><h2>Local by design</h2>
+    <ul class="feature-list"><li>Motion is measured from frame changes; no person, vehicle, or animal is identified.</li><li>Browser camera frames are sent to this Flask app for local processing in memory.</li><li>Only event metadata is saved in SQLite. No images or video are retained.</li></ul>
+    <div class="last-detection"><span class="metric-label">LAST MOTION EVENT</span><strong id="last-motion-time">No new event</strong></div>
+  </aside>
+</section>
+<section class="panel activity-panel">
+  <div class="panel-heading"><div><p class="eyebrow">SESSION ACTIVITY</p><h2>Latest motion events</h2></div><a class="text-link" href="{{ url_for('web.detection_history') }}">Open history →</a></div>
+  <div class="table-wrap"><table><thead><tr><th>TIME</th><th>TYPE</th><th>SOURCE</th><th>AREA</th></tr></thead><tbody id="live-events"><tr><td colspan="4" class="empty-state">Loading events…</td></tr></tbody></table></div>
+</section>
+{% endblock %}

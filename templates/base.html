@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07111f">
+    <meta name="description" content="MotionAI local motion detection and activity monitoring.">
+    <title>{{ title }} · MotionAI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='motionai.css') }}">
+    <script defer src="{{ url_for('static', filename='motionai.js') }}"></script>
+  </head>
+  <body data-page="{{ page }}">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <aside class="sidebar">
+      <a class="brand" href="{{ url_for('web.dashboard') }}" aria-label="MotionAI dashboard">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-copy"><strong>motion<span>ai</span></strong><small>ACTIVITY MONITOR</small></span>
+      </a>
+      <p class="nav-caption">WORKSPACE</p>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="{{ url_for('web.dashboard') }}" {% if page == 'dashboard' %}aria-current="page"{% endif %}><span class="nav-icon">01</span>Dashboard</a>
+        <a href="{{ url_for('web.live_monitoring') }}" {% if page == 'live' %}aria-current="page"{% endif %}><span class="nav-icon">02</span>Live monitoring</a>
+        <a href="{{ url_for('web.configuration') }}" {% if page == 'configuration' %}aria-current="page"{% endif %}><span class="nav-icon">03</span>Object settings</a>
+        <a href="{{ url_for('web.detection_history') }}" {% if page == 'history' %}aria-current="page"{% endif %}><span class="nav-icon">04</span>Detection history</a>
+        <a href="{{ url_for('web.analytics') }}" {% if page == 'analytics' %}aria-current="page"{% endif %}><span class="nav-icon">05</span>Analytics</a>
+        <a href="{{ url_for('web.telemetry') }}" {% if page == 'telemetry' %}aria-current="page"{% endif %}><span class="nav-icon">06</span>System telemetry</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="status-pip" aria-hidden="true"></span>
+        <div><strong>LOCAL INSTANCE</strong><small>No cloud connection</small></div>
+      </div>
+    </aside>
+
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-context"><span class="eyebrow">MOTION ACTIVITY / LOCAL WORKSPACE</span><strong>{{ title }}</strong></div>
+        <div class="topbar-tools">
+          <span id="app-clock" class="clock" aria-label="Local time">--:--:--</span>
+          <span class="environment-tag"><span class="status-pip" aria-hidden="true"></span>LOCAL</span>
+          <button class="button button-quiet button-small" id="page-refresh" type="button"><span aria-hidden="true">↻</span> Refresh</button>
+        </div>
+      </header>
+      <main id="main-content" class="page-content">
+        {% block content %}{% endblock %}
+      </main>
+      <footer class="app-footer"><span>MotionAI · local motion monitoring</span><span>Camera access is always user-initiated.</span></footer>
+    </div>
+
+    <dialog id="event-dialog" class="event-dialog" aria-labelledby="event-dialog-title">
+      <div class="dialog-heading"><div><p class="eyebrow">EVENT RECORD</p><h2 id="event-dialog-title">Motion event</h2></div><button class="icon-button" id="dialog-close" type="button" aria-label="Close event details">×</button></div>
+      <dl id="event-details" class="detail-list"></dl>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

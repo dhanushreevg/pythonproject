@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-heading">
+  <div><p class="eyebrow">INSIGHTS / RECORDED ACTIVITY</p><h1>Motion analytics</h1><p class="page-description">Charts and totals are calculated from stored application events, including clearly marked demo records.</p></div>
+  <button id="analytics-export" class="button button-secondary" type="button">Download CSV report</button>
+</section>
+<section class="panel filter-panel analytics-filters" aria-label="Analytics date range">
+  <label class="filter-field"><span>FROM</span><input id="analytics-start" class="field-control" type="date"></label>
+  <label class="filter-field"><span>TO</span><input id="analytics-end" class="field-control" type="date"></label>
+  <button id="analytics-apply" class="button button-primary" type="button">Update report</button>
+  <span id="analytics-range-label" class="subtle-label">Last 7 days</span>
+</section>
+<p id="analytics-notice" class="notice" role="status">Loading recorded activity…</p>
+<section class="metric-grid analytics-metrics">
+  <article class="metric-card"><span class="metric-label">EVENTS IN RANGE</span><strong id="analytics-total">—</strong><small>Stored motion records</small></article>
+  <article class="metric-card"><span class="metric-label">MOST ACTIVE DAY</span><strong id="analytics-active-day">—</strong><small>Within selected range</small></article>
+  <article class="metric-card"><span class="metric-label">TOP CATEGORY</span><strong id="analytics-top-category">—</strong><small>Recorded event type</small></article>
+</section>
+<section class="dashboard-grid analytics-charts">
+  <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">LAST 7 DAYS</p><h2>Daily motion activity</h2></div></div><div id="analytics-daily-chart" class="daily-chart" aria-label="Daily motion activity chart"></div></article>
+  <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">SELECTED RANGE</p><h2>Hourly activity</h2></div></div><div id="analytics-hourly-chart" class="bar-chart" aria-label="Hourly motion activity chart"></div></article>
+</section>
+<section class="panel">
+  <div class="panel-heading"><div><p class="eyebrow">EVENT TYPES</p><h2>Category distribution</h2></div></div>
+  <div id="analytics-categories" class="category-list"><p class="empty-state">No categories recorded.</p></div>
+</section>
+{% endblock %}

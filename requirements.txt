@@ -1,1 +1,3 @@
+Flask>=3.0,<4.0
 opencv-python
+gunicorn>=23,<24
