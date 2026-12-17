@@ -1,8 +1,12 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="page-heading">
-  <div><p class="eyebrow">INSIGHTS / RECORDED ACTIVITY</p><h1>Motion analytics</h1><p class="page-description">Charts and totals are calculated from stored application events, including clearly marked demo records.</p></div>
-  <button id="analytics-export" class="button button-secondary" type="button">Download CSV report</button>
+  <div>
+    <p class="eyebrow">INSIGHTS <span class="eyebrow-separator">/</span> RECORDED ACTIVITY</p>
+    <h1>Motion analytics</h1>
+    <p class="page-description">Explore trends calculated from stored events. Demo records are clearly identified and included in totals.</p>
+  </div>
+  <button id="analytics-export" class="button button-secondary" type="button"><svg class="icon"><use href="#icon-chart"></use></svg>Download report</button>
 </section>
 <section class="panel filter-panel analytics-filters" aria-label="Analytics date range">
   <label class="filter-field"><span>FROM</span><input id="analytics-start" class="field-control" type="date"></label>
@@ -12,16 +16,21 @@
 </section>
 <p id="analytics-notice" class="notice" role="status">Loading recorded activity…</p>
 <section class="metric-grid analytics-metrics">
-  <article class="metric-card"><span class="metric-label">EVENTS IN RANGE</span><strong id="analytics-total">—</strong><small>Stored motion records</small></article>
-  <article class="metric-card"><span class="metric-label">MOST ACTIVE DAY</span><strong id="analytics-active-day">—</strong><small>Within selected range</small></article>
-  <article class="metric-card"><span class="metric-label">TOP CATEGORY</span><strong id="analytics-top-category">—</strong><small>Recorded event type</small></article>
+  <article class="metric-card"><div class="metric-topline"><span class="metric-label">EVENTS IN RANGE</span><span class="metric-icon"><svg class="icon"><use href="#icon-activity"></use></svg></span></div><strong id="analytics-total">—</strong><small id="analytics-comparison">Stored motion records</small></article>
+  <article class="metric-card"><div class="metric-topline"><span class="metric-label">MOST ACTIVE DAY</span><span class="metric-icon metric-icon-blue"><svg class="icon"><use href="#icon-chart"></use></svg></span></div><strong id="analytics-active-day">—</strong><small>Within selected range</small></article>
+  <article class="metric-card"><div class="metric-topline"><span class="metric-label">PEAK HOUR · UTC</span><span class="metric-icon metric-icon-violet"><svg class="icon"><use href="#icon-radar"></use></svg></span></div><strong id="analytics-peak-hour">—</strong><small id="analytics-peak-count">Recorded detections</small></article>
+  <article class="metric-card metric-card-accent"><div class="metric-topline"><span class="metric-label">TOP CATEGORY</span><span class="metric-icon metric-icon-cyan"><svg class="icon"><use href="#icon-spark"></use></svg></span></div><strong id="analytics-top-category">—</strong><small>Recorded event type · no AI inference</small></article>
 </section>
 <section class="dashboard-grid analytics-charts">
-  <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">LAST 7 DAYS</p><h2>Daily motion activity</h2></div></div><div id="analytics-daily-chart" class="daily-chart" aria-label="Daily motion activity chart"></div></article>
-  <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">SELECTED RANGE</p><h2>Hourly activity</h2></div></div><div id="analytics-hourly-chart" class="bar-chart" aria-label="Hourly motion activity chart"></div></article>
+  <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">SELECTED RANGE</p><h2>Daily motion activity</h2></div><span class="chart-units">EVENTS / DAY</span></div><div id="analytics-daily-chart" class="activity-chart daily-activity-bars" role="img" aria-label="Daily motion activity chart"></div></article>
+  <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow">SELECTED RANGE</p><h2>Hourly activity</h2></div><span class="chart-units">EVENTS / UTC HOUR</span></div><div id="analytics-hourly-chart" class="activity-chart activity-line-chart" role="img" aria-label="Hourly motion activity chart"></div></article>
 </section>
-<section class="panel">
-  <div class="panel-heading"><div><p class="eyebrow">EVENT TYPES</p><h2>Category distribution</h2></div></div>
-  <div id="analytics-categories" class="category-list"><p class="empty-state">No categories recorded.</p></div>
+<section class="panel category-panel">
+  <div class="panel-heading"><div><p class="eyebrow">EVENT TYPES</p><h2>Category distribution</h2></div><span class="chart-units">FROM STORED RECORDS</span></div>
+  <div id="analytics-categories" class="category-visualization">
+    <div id="analytics-donut" class="analytics-donut" role="img" aria-label="Category distribution chart"><span><strong id="analytics-donut-total">0</strong><small>events</small></span></div>
+    <div id="analytics-legend" class="category-legend"><p class="empty-state">Loading categories…</p></div>
+  </div>
 </section>
+<section class="comparison-note"><svg class="icon"><use href="#icon-activity"></use></svg><span>Period comparison uses the immediately preceding date range and actual stored events. When the prior period has no events, percentage change is shown as unavailable.</span></section>
 {% endblock %}

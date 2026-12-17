@@ -1,29 +1,40 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="page-heading">
-  <div><p class="eyebrow">PREFERENCES / DEMONSTRATION ONLY</p><h1>Object detection settings</h1><p class="page-description">Save local preferences for the demo. These options do not activate an AI model or classify camera objects.</p></div>
-  <span class="demo-chip">NO AI MODEL CONNECTED</span>
+  <div>
+    <p class="eyebrow">PREFERENCES <span class="eyebrow-separator">/</span> LOCAL CONFIGURATION</p>
+    <h1>Object detection settings</h1>
+    <p class="page-description">Tune motion processing and save category preferences for this workspace.</p>
+  </div>
+  <span class="demo-chip"><svg class="icon"><use href="#icon-spark"></use></svg> PREFERENCES ONLY</span>
 </section>
+<div class="model-notice model-notice-wide"><span class="model-notice-mark"><svg class="icon"><use href="#icon-spark"></use></svg></span><span><strong>Object classification is not connected</strong><small>Person, vehicle, animal, and other category switches are saved preferences only. The current detector compares image frames for motion; it does not identify objects.</small></span></div>
 <p id="settings-notice" class="notice" role="status">Loading saved preferences…</p>
 <form id="settings-form" class="settings-layout">
   <section class="panel settings-panel">
-    <div class="panel-heading"><div><p class="eyebrow">DEMO FILTERS</p><h2>Object categories</h2></div><span class="subtle-label">PREFERENCES ONLY</span></div>
+    <div class="panel-heading"><div><p class="eyebrow">DEMO FILTERS</p><h2>Category preferences</h2></div><span class="subtle-label">4 OPTIONS</span></div>
     <div class="toggle-list">
-      <label class="toggle-row"><span><strong>Person detection</strong><small>Preference only; no person classifier is installed</small></span><input type="checkbox" data-class-toggle="Person Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
-      <label class="toggle-row"><span><strong>Vehicle detection</strong><small>Preference only; no vehicle classifier is installed</small></span><input type="checkbox" data-class-toggle="Vehicle Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
-      <label class="toggle-row"><span><strong>Animal detection</strong><small>Preference only; no animal classifier is installed</small></span><input type="checkbox" data-class-toggle="Animal Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
-      <label class="toggle-row"><span><strong>Other object detection</strong><small>Preference only; no object classifier is installed</small></span><input type="checkbox" data-class-toggle="Other Object Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
+      <label class="toggle-row"><span class="category-symbol category-person">P</span><span class="toggle-copy"><strong>Person detection</strong><small>Preference only · no person classifier installed</small></span><input type="checkbox" data-class-toggle="Person Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
+      <label class="toggle-row"><span class="category-symbol category-vehicle">V</span><span class="toggle-copy"><strong>Vehicle detection</strong><small>Preference only · no vehicle classifier installed</small></span><input type="checkbox" data-class-toggle="Vehicle Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
+      <label class="toggle-row"><span class="category-symbol category-animal">A</span><span class="toggle-copy"><strong>Animal detection</strong><small>Preference only · no animal classifier installed</small></span><input type="checkbox" data-class-toggle="Animal Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
+      <label class="toggle-row"><span class="category-symbol category-other">O</span><span class="toggle-copy"><strong>Other objects</strong><small>Preference only · no general object classifier installed</small></span><input type="checkbox" data-class-toggle="Other Object Detection"><span class="toggle-ui" aria-hidden="true"></span></label>
     </div>
   </section>
   <section class="panel settings-panel">
-    <div class="panel-heading"><div><p class="eyebrow">MOTION INPUT</p><h2>Motion sensitivity</h2></div></div>
-    <label class="field-label" for="sensitivity-input">Sensitivity <output id="sensitivity-value" for="sensitivity-input">75</output></label>
-    <input id="sensitivity-input" class="range-input" type="range" min="10" max="100" step="1" value="75">
-    <p class="field-hint">Only used to tune frame-change sensitivity in browser-camera mode.</p>
-    <label class="field-label" for="interval-input">Detection interval</label>
-    <select id="interval-input" class="field-control"><option value="250">250 ms</option><option value="500">500 ms</option><option value="1000">1 second</option><option value="2000">2 seconds</option><option value="5000">5 seconds</option></select>
-    <p class="field-hint">Controls how often the browser samples a frame or demo event.</p>
-    <div class="button-row settings-actions"><button class="button button-primary" type="submit">Save settings</button><button class="button button-secondary" id="reset-settings" type="button">Reset defaults</button></div>
+    <div class="panel-heading"><div><p class="eyebrow">MOTION INPUT</p><h2>Processing preferences</h2></div></div>
+    <div class="setting-control">
+      <label class="field-label" for="sensitivity-input"><span>Motion sensitivity</span><output id="sensitivity-value" for="sensitivity-input">75</output></label>
+      <input id="sensitivity-input" class="range-input" type="range" min="10" max="100" step="1" value="75" aria-describedby="sensitivity-hint">
+      <div class="range-labels"><span>Less sensitive</span><span>More sensitive</span></div>
+      <p id="sensitivity-hint" class="field-hint">Only tunes frame-change sensitivity in browser-camera mode. It does not change object classification.</p>
+    </div>
+    <div class="setting-control">
+      <label class="field-label" for="interval-input"><span>Detection interval</span></label>
+      <select id="interval-input" class="field-control"><option value="250">250 ms · Fast</option><option value="500">500 ms</option><option value="1000">1 second · Balanced</option><option value="2000">2 seconds</option><option value="5000">5 seconds · Efficient</option></select>
+      <p class="field-hint">Controls browser frame sampling or demo event cadence.</p>
+    </div>
+    <div class="configuration-summary"><span class="status-pip"></span><span><strong>Saved locally</strong><small>Preferences are persisted in the local SQLite database.</small></span></div>
+    <div class="button-row settings-actions"><button class="button button-primary" type="submit">Save preferences</button><button class="button button-secondary" id="reset-settings" type="button">Reset defaults</button></div>
   </section>
 </form>
 {% endblock %}

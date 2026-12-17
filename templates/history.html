@@ -1,20 +1,29 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="page-heading">
-  <div><p class="eyebrow">EVENTS / SQLITE RECORDS</p><h1>Detection history</h1><p class="page-description">Search, filter, inspect, export, or delete stored motion event metadata.</p></div>
-  <div class="button-row"><button id="history-export" class="button button-secondary" type="button">Export CSV</button><button id="history-clear" class="button button-danger" type="button">Clear history</button></div>
+  <div>
+    <p class="eyebrow">EVENTS <span class="eyebrow-separator">/</span> SQLITE RECORDS</p>
+    <h1>Detection history</h1>
+    <p class="page-description">Search, filter, inspect, export, or remove motion event metadata stored by this instance.</p>
+  </div>
+  <div class="button-row"><button id="history-export" class="button button-secondary" type="button"><svg class="icon"><use href="#icon-chart"></use></svg>Export CSV</button><button id="history-clear" class="button button-danger" type="button"><svg class="icon"><use href="#icon-close"></use></svg>Clear history</button></div>
 </section>
 <p id="history-notice" class="notice" role="status">Loading event records…</p>
 <section class="panel filter-panel" aria-label="Filter event history">
-  <label class="filter-field filter-search"><span>SEARCH</span><input id="history-search" class="field-control" type="search" placeholder="Search event, source, or ID"></label>
+  <label class="filter-field filter-search"><span>SEARCH EVENTS</span><input id="history-search" class="field-control" type="search" placeholder="Search event, source, or ID"></label>
   <label class="filter-field"><span>FROM</span><input id="history-start" class="field-control" type="date"></label>
   <label class="filter-field"><span>TO</span><input id="history-end" class="field-control" type="date"></label>
   <label class="filter-field"><span>CATEGORY</span><select id="history-category" class="field-control"><option value="">All categories</option><option value="motion">Motion</option><option value="person">Person</option><option value="vehicle">Vehicle</option><option value="animal">Animal</option><option value="other">Other</option></select></label>
+  <label class="filter-field"><span>SOURCE</span><select id="history-source" class="field-control"><option value="">All sources</option><option value="demo">Demo simulation</option><option value="camera">Local camera</option><option value="recorded">Other recorded</option></select></label>
   <label class="filter-field"><span>SORT</span><select id="history-sort" class="field-control"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label>
   <button id="history-apply" class="button button-primary" type="button">Apply filters</button>
 </section>
 <section class="panel activity-panel">
   <div class="panel-heading"><div><p class="eyebrow">STORED EVENT METADATA</p><h2>Event records</h2></div><span id="history-count" class="subtle-label">0 records</span></div>
   <div class="table-wrap"><table><thead><tr><th>TIME</th><th>EVENT</th><th>SOURCE</th><th>AREA</th><th>DETAILS</th><th></th></tr></thead><tbody id="history-events"><tr><td colspan="6" class="empty-state">Loading records…</td></tr></tbody></table></div>
+  <div class="pagination-controls" aria-label="History pagination">
+    <span id="history-page-label" class="subtle-label">Page 1</span>
+    <div class="button-row"><button id="history-prev" class="button button-secondary button-small" type="button" disabled>Previous</button><button id="history-next" class="button button-secondary button-small" type="button" disabled>Next</button></div>
+  </div>
 </section>
 {% endblock %}

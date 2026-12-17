@@ -71,8 +71,7 @@ def _failure(message: str, status: int) -> tuple[Response, int]:
     return jsonify({"ok": False, "error": {"message": message}}), status
 
 
-def _events() -> tuple[list[dict[str, Any]], str]:
-    items = get_motion_events(sample_data=None)
+def _data_source(items: list[dict[str, Any]]) -> str:
     sample_count = sum(bool(item["sample"]) for item in items)
     local_count = len(items) - sample_count
     camera_count = sum(
@@ -83,13 +82,18 @@ def _events() -> tuple[list[dict[str, Any]], str]:
         source = "empty"
     elif local_count and sample_count:
         source = "mixed"
-    elif camera_count and camera_count != local_count:
-        source = "mixed"
-    elif camera_count:
-        source = "local-camera"
-    else:
+    elif sample_count:
         source = "sample"
-    return items, source
+    elif camera_count:
+        source = "local-camera" if camera_count == local_count else "mixed"
+    else:
+        source = "recorded"
+    return source
+
+
+def _events() -> tuple[list[dict[str, Any]], str]:
+    items = get_motion_events(sample_data=None)
+    return items, _data_source(items)
 
 
 def _parse_bound(value: str, name: str) -> datetime:
@@ -107,14 +111,17 @@ def _parse_bound(value: str, name: str) -> datetime:
     return parsed.replace(tzinfo=timezone.utc) if parsed.tzinfo is None else parsed
 
 
-def _filtered_events() -> tuple[list[dict[str, Any]], str]:
-    items, source = _events()
+def _filtered_events(*, ignore_date_filters: bool = False) -> tuple[list[dict[str, Any]], str]:
+    items, _ = _events()
     query = request.args.get("q", "").strip().casefold()
     category = request.args.get("category", "").strip().casefold()
+    source_type = request.args.get("source_type", "").strip().casefold()
     start_value = request.args.get("start")
     end_value = request.args.get("end")
-    start = _parse_bound(start_value, "start") if start_value else None
-    end = _parse_bound(end_value, "end") if end_value else None
+    if source_type and source_type not in {"demo", "camera", "recorded"}:
+        raise ValueError("source_type must be demo, camera, or recorded.")
+    start = _parse_bound(start_value, "start") if start_value and not ignore_date_filters else None
+    end = _parse_bound(end_value, "end") if end_value and not ignore_date_filters else None
     if start and end and start > end:
         raise ValueError("start must be earlier than or equal to end.")
     filtered = []
@@ -128,12 +135,22 @@ def _filtered_events() -> tuple[list[dict[str, Any]], str]:
             continue
         if category and category != item["kind"].casefold():
             continue
+        is_camera_event = (
+            not item["sample"]
+            and item["source"] == "authorized local browser camera"
+        )
+        if source_type == "demo" and not item["sample"]:
+            continue
+        if source_type == "camera" and not is_camera_event:
+            continue
+        if source_type == "recorded" and (item["sample"] or is_camera_event):
+            continue
         if start and timestamp < start:
             continue
         if end and timestamp > end:
             continue
         filtered.append(item)
-    return filtered, source
+    return filtered, _data_source(filtered)
 
 
 def _render_page(page: str) -> Response:
@@ -393,7 +410,7 @@ def api_save_settings() -> tuple[Response, int]:
 @web.get("/api/analytics")
 def api_analytics() -> tuple[Response, int]:
     try:
-        items, source = _filtered_events()
+        items, source = _filtered_events(ignore_date_filters=True)
     except ValueError as error:
         return _failure(str(error), 400)
     except sqlite3.Error:
@@ -422,6 +439,22 @@ def api_analytics() -> tuple[Response, int]:
         occurred = datetime.fromisoformat(item["timestamp"].replace("Z", "+00:00")).astimezone(timezone.utc)
         if start <= occurred.date() <= end:
             selected.append(item)
+    previous_start = start - timedelta(days=days)
+    previous_end = start - timedelta(days=1)
+    previous_total = sum(
+        previous_start
+        <= datetime.fromisoformat(item["timestamp"].replace("Z", "+00:00"))
+        .astimezone(timezone.utc)
+        .date()
+        <= previous_end
+        for item in items
+    )
+    event_change = len(selected) - previous_total
+    percent_change = (
+        round(event_change * 100 / previous_total, 1)
+        if previous_total
+        else None
+    )
     day_counts: dict[str, int] = {}
     hour_counts: dict[str, int] = {f"{hour:02d}:00": 0 for hour in range(24)}
     category_counts: dict[str, int] = {}
@@ -452,6 +485,13 @@ def api_analytics() -> tuple[Response, int]:
             "start": start.isoformat(),
             "end": end.isoformat(),
             "total_events": len(selected),
+            "previous_period": {
+                "start": previous_start.isoformat(),
+                "end": previous_end.isoformat(),
+                "total_events": previous_total,
+            },
+            "change": event_change,
+            "change_percent": percent_change,
             "daily_activity": daily,
             "weekly_activity": weekly,
             "hourly_activity": selected_hours,

@@ -1,20 +1,25 @@
 from __future__ import annotations
 
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from typing import Any
 
 
 def sample_detections(now: datetime | None = None) -> list[dict[str, Any]]:
     current = now or datetime.now(timezone.utc)
     entries = [
-        (timedelta(minutes=18), 892, (112, 74, 58, 96)),
-        (timedelta(hours=2), 1240, (203, 116, 84, 71)),
-        (timedelta(hours=8), 736, (61, 42, 49, 63)),
+        (6, 892, (112, 74, 58, 96)),
+        (12, 1240, (203, 116, 84, 71)),
+        (18, 736, (61, 42, 49, 63)),
     ]
     result = []
-    for index, (age, area, box) in enumerate(entries, start=1):
-        timestamp = (current - age).isoformat(timespec="seconds").replace("+00:00", "Z")
+    for index, (hour, area, box) in enumerate(entries, start=1):
+        timestamp = current.replace(
+            hour=hour,
+            minute=(18, 42, 6)[index - 1],
+            second=0,
+            microsecond=0,
+        ).isoformat(timespec="seconds").replace("+00:00", "Z")
         x, y, width, height = box
         result.append(
             {

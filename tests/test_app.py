@@ -1,7 +1,7 @@
 import sqlite3
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -160,6 +160,33 @@ class MotionAIWebTests(unittest.TestCase):
             404,
         )
 
+    def test_detection_source_filter_separates_demo_camera_and_manual_records(self) -> None:
+        for source in (
+            "demo simulation",
+            "authorized local browser camera",
+            "manual entry",
+        ):
+            response = self.client.post(
+                "/api/detections",
+                json={"source": source, "area_pixels": 123},
+            )
+            self.assertEqual(response.status_code, 201)
+
+        demo = self.client.get("/api/detections?source_type=demo").get_json()["data"]
+        camera = self.client.get("/api/detections?source_type=camera").get_json()["data"]
+        recorded = self.client.get("/api/detections?source_type=recorded").get_json()["data"]
+        self.assertEqual(demo["total"], 4)
+        self.assertEqual(camera["total"], 1)
+        self.assertEqual(recorded["total"], 1)
+        self.assertEqual(demo["data_source"], "sample")
+        self.assertEqual(camera["data_source"], "local-camera")
+        self.assertEqual(recorded["data_source"], "recorded")
+        self.assertTrue(all(item["sample"] for item in demo["items"]))
+        self.assertEqual(camera["items"][0]["source"], "authorized local browser camera")
+
+        invalid = self.client.get("/api/detections?source_type=external")
+        self.assertEqual(invalid.status_code, 400)
+
     def test_detection_validation_and_invalid_filters_return_json_errors(self) -> None:
         invalid_payloads = (
             {"kind": ["motion"]},
@@ -237,6 +264,27 @@ class MotionAIWebTests(unittest.TestCase):
 
         invalid_range = self.client.get("/api/analytics?start=2026-01-03&end=2026-01-01")
         self.assertEqual(invalid_range.status_code, 400)
+
+    def test_analytics_compares_selected_period_with_previous_stored_events(self) -> None:
+        previous_day = datetime.now(timezone.utc) - timedelta(days=1)
+        created = self.client.post(
+            "/api/detections",
+            json={
+                "source": "manual entry",
+                "timestamp": previous_day.isoformat(),
+                "area_pixels": 10,
+            },
+        )
+        self.assertEqual(created.status_code, 201)
+
+        today = datetime.now(timezone.utc).date().isoformat()
+        result = self.client.get(f"/api/analytics?start={today}&end={today}")
+
+        self.assertEqual(result.status_code, 200)
+        data = result.get_json()["data"]
+        self.assertEqual(data["previous_period"]["total_events"], 1)
+        self.assertEqual(data["change"], 2)
+        self.assertEqual(data["change_percent"], 200)
 
     def test_demo_records_are_explicit_and_saved_to_sqlite(self) -> None:
         response = self.client.post(
